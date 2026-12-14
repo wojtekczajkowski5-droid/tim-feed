@@ -1,0 +1,3877 @@
+<?xml version="1.0" encoding="utf-8"?>
+<offers xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1">
+  <o id="18608243093" url="https://sklep.mart-electronics.pl/pl/oferta/przekaznik-czasowy-tr-20" price="52.84" avail="1" stock="5">
+    <cat><![CDATA[Dom i Ogród/Budownictwo i Akcesoria/Elektryka i akcesoria/Zabezpieczenia i rozdzielnice]]></cat>
+    <name><![CDATA[Przekaźnik Czasowy TR-20]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1509-large_default/przekaznik-czasowy-tr-20.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1510-large_default/przekaznik-czasowy-tr-20.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1>Przekaźnik czasowy TR-20 – opóźnione załączanie i wyłączanie odbiorników</h1>
+<p></p>
+<p>Przekaźnik czasowy TR-20 służy do załączania lub wyłączania odbiorników z opóźnieniem od momentu włączenia napięcia zasilania. Urządzenie przeznaczone jest do montażu w puszce instalacyjnej i znajduje zastosowanie w automatyce budynkowej, instalacjach elektrycznych oraz układach sterowania.</p>
+<p>Dzięki zastosowaniu styków galwanicznie odseparowanych (1x NO, 1x NC) ten sam przekaźnik może realizować funkcję opóźnionego włączenia lub opóźnionego wyłączenia odbiornika. Pozwala to wykorzystać urządzenie w wielu różnych aplikacjach bez konieczności stosowania dodatkowych modułów.</p>
+<p></p>
+<h2>Zastosowanie</h2>
+<p>Przekaźnik czasowy TR-20 może być stosowany w sterowaniu:</p>
+<ul>
+<li>oświetleniem,</li>
+<li>wentylatorami,</li>
+<li>pompami,</li>
+<li>elektrozaworami,</li>
+<li>nagrzewnicami,</li>
+<li>urządzeniami automatyki budynkowej,</li>
+<li>urządzeniami przemysłowymi,</li>
+<li>układami wymagającymi opóźnionego startu lub zatrzymania.</li>
+</ul>
+<p></p>
+<h2>Najważniejsze zalety</h2>
+<h3>Duża moc łączeniowa 16A</h3>
+<p>TR-20 wyposażony został w wysokiej jakości przekaźnik wykonawczy o obciążalności do 16A (4000W). Dzięki temu może współpracować zarówno z oświetleniem, jak i urządzeniami o większej mocy.</p>
+<h3>Odporność na prądy rozruchowe do 100A</h3>
+<p>W urządzeniu zastosowano przekaźnik OMRON G2RL-1-E-HR, który umożliwia pewne załączanie odbiorników generujących wysokie prądy rozruchowe. Maksymalny prąd udarowy wynosi aż 100A.</p>
+<h3>Bardzo niski pobór energii</h3>
+<p>Pobór mocy wynosi jedynie 0,25W. Dzięki temu przekaźnik może pracować przez całą dobę przy minimalnym zużyciu energii elektrycznej. Jest to szczególnie istotne w instalacjach pracujących nieprzerwanie przez wiele lat.</p>
+<h3>Opóźnione włączenie lub wyłączenie</h3>
+<p>Galwanicznie odseparowane styki NO i NC umożliwiają realizację dwóch najczęściej wykorzystywanych funkcji:</p>
+<ul>
+<li>opóźnione załączenie odbiornika,</li>
+<li>opóźnione wyłączenie odbiornika.</li>
+</ul>
+<h3>Regulacja czasu</h3>
+<p>TR-20 umożliwia ustawienie czasu opóźnienia w trzech zakresach:</p>
+<ul>
+<li>1 s – 60 s,</li>
+<li>1 s – 6 min,</li>
+<li>1 s – 60 min.</li>
+</ul>
+<p>Zakres wybierany jest przyciskiem MODE, natomiast dokładna wartość czasu ustawiana jest za pomocą potencjometru.</p>
+<h3>Sygnalizacja LED</h3>
+<p>Wbudowane diody LED informują o:</p>
+<ul>
+<li>obecności napięcia zasilania,</li>
+<li>odliczaniu czasu opóźnienia,</li>
+<li>aktualnym stanie przekaźnika,</li>
+<li>wybranym zakresie czasowym.</li>
+</ul>
+<p></p>
+<h2>Dlaczego warto wybrać TR-20?</h2>
+<ul>
+<li>moc łączeniowa 16A (4000W),</li>
+<li>prąd rozruchowy do 100A,</li>
+<li>bardzo niski pobór mocy – tylko 0,25W,</li>
+<li>funkcja opóźnionego załączenia i wyłączenia,</li>
+<li>trzy zakresy czasowe do 60 minut,</li>
+<li>montaż w standardowej puszce Ø60 mm,</li>
+<li>polski produkt,</li>
+<li>3 lata gwarancji.</li>
+</ul>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567008]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TR-20]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="14083086015" url="https://sklep.mart-electronics.pl/pl/sterowniki-do-instalacji-fotowoltaicznych/sterownik-do-instalacji-fotowoltaicznych-cs-03-3" price="430.89" avail="1" stock="5">
+    <cat><![CDATA[Fotowoltaika/Sterowniki do instalacji fotowoltaicznych]]></cat>
+    <name><![CDATA[Sterownik do instalacji fotowoltaicznych CS-03-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1502-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-03-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1503-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-03-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1504-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-03-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1505-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-03-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Sterownik do instalacji fotowoltaicznych CS-03-3 – inteligentne zarządzanie energią słoneczną</strong></h1>
+<p>Jeśli posiadasz instalację fotowoltaiczną i chcesz optymalnie wykorzystać nadmiar wyprodukowanej energii, <strong>sterownik fotowoltaiczny CS-03-3</strong> to rozwiązanie, którego potrzebujesz!<br />Ten inteligentny sterownik automatycznie <strong>włącza odbiorniki</strong>, gdy natężenie światła słonecznego przekracza ustawiony próg (ON), oraz <strong>wyłącza je</strong>, gdy natężenie spada poniżej wartości progowej (OFF).<br />Dzięki temu możesz <strong>maksymalnie wykorzystać energię ze swojej instalacji PV</strong>, zasilając np. <strong>podgrzewacze wody, systemy grzewcze</strong>.</p>
+<p></p>
+<h2><strong>Najważniejsze cechy i zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Inteligentne sterowanie energią słoneczną</strong> – automatyczne włączanie i wyłączanie urządzeń w zależności od poziomu nasłonecznienia</p>
+</li>
+<li>
+<p><strong>Efektywne wykorzystanie nadwyżek energii z fotowoltaiki</strong></p>
+</li>
+<li>
+<p><strong>Zwiększenie autokonsumpcji energii</strong> i ograniczenie strat</p>
+</li>
+<li>
+<p><strong>Prosta konfiguracja i bezobsługowa praca</strong></p>
+</li>
+<li>
+<p>Idealny do zastosowań <strong>domowych i przemysłowych</strong></p>
+</li>
+</ul>
+<p><strong></strong></p>
+<h2><strong>Zaawansowany sterownik solarny z trzema niezależnymi modułami</strong></h2>
+<p>Sterownik <strong>CS-03-3</strong> posiada <strong>trzy niezależne moduły sterujące</strong>, z których każdy wyposażony jest w <strong>oddzielne regulacje progów załączenia i wyłączenia</strong>.<br />Umożliwia to precyzyjne dostosowanie parametrów pracy do warunków oświetleniowych i potrzeb instalacji.</p>
+<h3><strong>Regulacja progu załączenia (ON)</strong></h3>
+<ul>
+<li>
+<p>Charakterystyka logarytmiczna</p>
+</li>
+<li>
+<p>Zakres regulacji: <strong>3–100 klx</strong></p>
+</li>
+</ul>
+<h3><strong>Regulacja progu wyłączenia (OFF)</strong></h3>
+<ul>
+<li>
+<p>Charakterystyka liniowa</p>
+</li>
+<li>
+<p>Zakres regulacji: <strong>20–100%</strong> wartości progu załączenia (ON)</p>
+</li>
+</ul>
+<p>Takie rozwiązanie gwarantuje <strong>stabilną i precyzyjną pracę</strong> niezależnie od zmian nasłonecznienia.</p>
+<p></p>
+<h2><strong>Zestaw zawiera</strong></h2>
+<ul>
+<li>
+<p><strong>Sterownik CS-03</strong> – obudowa niepalna (ABS V0)</p>
+</li>
+<li>
+<p><strong>Czujnik zewnętrzny</strong> – obudowa niepalna (ABS)</p>
+</li>
+</ul>
+<p><strong>Czujnik w obudowie hermetycznej (IP65)</strong> z dławikiem, przeznaczony do montażu na ścianie lub innej pionowej powierzchni (wkręty w zestawie).</p>
+<ul>
+<li>
+<p>Długość przewodu łączącego sterownik z czujnikiem: do <strong>1000 m</strong> (dla przewodu 2 × 0,5 mm²)</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Dane techniczne</strong></h2>
+<h3><strong>Parametry elektryczne</strong></h3>
+<ul>
+<li>
+<p>Moc łączeniowa: <strong>3 × 16 A (4000 W)</strong> przy 250V AC / <strong>3 × 16 A (384 W)</strong> przy 24V DC</p>
+</li>
+<li>
+<p>Odporność na prąd udarowy: <strong>100 A w każdym module</strong></p>
+</li>
+<li>
+<p>Styki przekaźników: <strong>3x NO (zwierny)</strong>, galwanicznie odseparowane – umożliwiają różne konfiguracje połączeń</p>
+</li>
+</ul>
+<h3><strong>Parametry sterowania</strong></h3>
+<ul>
+<li>
+<p>Niezależna regulacja progów dla każdego modułu:</p>
+<ul>
+<li>
+<p>ON (logarytmiczna): <strong>3–100 klx</strong></p>
+</li>
+<li>
+<p>OFF (liniowa): <strong>20–100%</strong> wartości progu ON</p>
+</li>
+</ul>
+</li>
+</ul>
+<h3><strong>Sygnalizacja świetlna LED</strong></h3>
+<ul>
+<li>
+<p><strong>Zielona dioda LED</strong> – sygnalizuje obecność napięcia zasilania (230V AC)</p>
+</li>
+<li>
+<p><strong>Czerwone diody LED</strong> – informują o przekroczeniu ustawionego progu oświetlenia</p>
+</li>
+<li>
+<p><strong>Niebieskie diody LED</strong> – wskazują załączenie styków przekaźników</p>
+</li>
+</ul>
+<h3><strong>Montaż</strong></h3>
+<ul>
+<li>
+<p>Na szynie DIN 35 mm</p>
+</li>
+<li>
+<p>Szerokość: trzy moduły po 52 mm</p>
+</li>
+</ul>
+<hr />
+<h2><strong>Dlaczego warto wybrać sterownik CS-03-3</strong></h2>
+<ul>
+<li>
+<p><strong>Maksymalne wykorzystanie energii z fotowoltaiki</strong></p>
+</li>
+<li>
+<p><strong>Automatyczne sterowanie obciążeniem</strong> bez potrzeby nadzoru</p>
+</li>
+<li>
+<p><strong>Niezawodność i bezpieczeństwo</strong> dzięki wysokiej odporności na prądy udarowe</p>
+</li>
+<li>
+<p><strong>Wysoka jakość wykonania</strong> – trwała, niepalna obudowa</p>
+</li>
+<li>
+<p><strong>Uniwersalne zastosowanie</strong> – do domu, firmy, warsztatu, gospodarstwa rolnego</p>
+</li>
+</ul>
+<hr />
+<h2><strong>Zoptymalizuj zużycie energii z instalacji PV</strong></h2>
+<p></p>
+<p>Sterownik <strong>CS-03-3</strong> to niezawodne i inteligentne urządzenie, które pomaga <strong>zwiększyć efektywność energetyczną</strong> Twojej instalacji fotowoltaicznej.<br />Automatyzuje pracę odbiorników, <strong>zmniejsza straty energii</strong> i zapewnia <strong>pełną kontrolę nad zużyciem prądu z własnego źródła</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567480]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[CS-03-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="12640749204" url="https://sklep.mart-electronics.pl/pl/sterowniki-do-instalacji-fotowoltaicznych/sterownik-do-instalacji-fotowoltaicznych-cs-01-3" price="197.55" avail="1" stock="5">
+    <cat><![CDATA[Fotowoltaika/Sterowniki do instalacji fotowoltaicznych]]></cat>
+    <name><![CDATA[Sterownik do instalacji fotowoltaicznych CS-01-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1495-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1501-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1500-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1499-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1498-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1497-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1496-large_default/sterownik-do-instalacji-fotowoltaicznych-cs-01-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Sterownik do instalacji fotowoltaicznych CS-01-3 – inteligentne wykorzystanie nadmiaru energii słonecznej</strong></h1>
+<p>Masz instalację fotowoltaiczną i szukasz sposobu, by efektywnie wykorzystać nadmiar wyprodukowanej energii?<br /><strong>Sterownik fotowoltaiczny CS-01-3</strong> to proste i skuteczne rozwiązanie, które pozwala <strong>automatycznie sterować odbiornikami</strong> w zależności od poziomu nasłonecznienia.</p>
+<p>Urządzenie <strong>włącza odbiornik</strong>, gdy natężenie światła przekroczy ustawiony próg (ON), oraz <strong>wyłącza go</strong>, gdy spadnie poniżej ustalonej wartości (OFF).<br />Działa również w trybie odwrotnym (styki <strong>NO/NC</strong>), co zwiększa elastyczność zastosowań.</p>
+<p>Dzięki temu możesz <strong>wykorzystać nadmiar energii z fotowoltaiki</strong> do zasilania <strong>podgrzewaczy wody</strong>, <strong>grzałek</strong>, czy innych odbiorników elektrycznych.</p>
+<p></p>
+<h2><strong>Najważniejsze cechy i zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Automatyczne sterowanie obciążeniem</strong> w zależności od nasłonecznienia</p>
+</li>
+<li>
+<p><strong>Inteligentne wykorzystanie nadwyżek energii</strong> z instalacji PV</p>
+</li>
+<li>
+<p><strong>Możliwość pracy w dwóch konfiguracjach</strong> – styki NO lub NC</p>
+</li>
+<li>
+<p><strong>Prosta regulacja progów ON/OFF</strong> za pomocą dwóch pokręteł</p>
+</li>
+<li>
+<p><strong>Kompaktowa budowa</strong> – montaż na szynie DIN 35 mm (1 moduł, 18 mm)</p>
+</li>
+<li>
+<p><strong>Zwiększona trwałość i odporność na prądy udarowe</strong></p>
+</li>
+</ul>
+<p><strong></strong></p>
+<h2><strong>Parametry regulacji</strong></h2>
+<p>Sterownik CS-01-3 wyposażony jest w <strong>dwa niezależne pokrętła</strong> umożliwiające precyzyjne ustawienie progów:</p>
+<h3><strong>Regulacja progu załączenia (ON)</strong></h3>
+<ul>
+<li>
+<p>Charakterystyka: logarytmiczna</p>
+</li>
+<li>
+<p>Zakres: <strong>3–100 klx</strong></p>
+</li>
+</ul>
+<h3><strong>Regulacja progu wyłączenia (OFF)</strong></h3>
+<ul>
+<li>
+<p>Charakterystyka: liniowa</p>
+</li>
+<li>
+<p>Zakres: <strong>20–100%</strong> wartości progu włączenia</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Zawartość zestawu</strong></h2>
+<p></p>
+<ul>
+<li>
+<p><strong>Sterownik CS-01</strong> – obudowa niepalna (ABS V0)</p>
+</li>
+<li>
+<p><strong>Czujnik zewnętrzny</strong> – obudowa niepalna (ABS)</p>
+</li>
+</ul>
+<p><strong>Czujnik w hermetycznej obudowie (IP65)</strong> z dławikiem, przeznaczony do montażu na ścianie lub innej pionowej powierzchni (wkręty w zestawie)</p>
+<p></p>
+<ul>
+<li>
+<p>Długość przewodu do czujnika: do <strong>1000 m</strong> (dla 2 × 0,5 mm²)</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Dane techniczne</strong></h2>
+<h3><strong>Parametry elektryczne</strong></h3>
+<ul>
+<li>
+<p>Moc łączeniowa: <strong>16 A (4000 W)</strong> przy 250V AC / <strong>16 A (384 W)</strong> przy 24V DC</p>
+</li>
+<li>
+<p>Odporność na prąd udarowy: <strong>100 A</strong></p>
+</li>
+<li>
+<p>Styki przekaźnika: <strong>1 NO (zwierny)</strong>, <strong>1 NC (rozwierny)</strong> – galwanicznie odseparowane</p>
+</li>
+</ul>
+<h3><strong>Sygnalizacja świetlna LED</strong></h3>
+<ul>
+<li>
+<p><strong>Zielony LED</strong> – obecność napięcia zasilania (230V AC)</p>
+</li>
+<li>
+<p><strong>Czerwony LED</strong> – przekroczenie ustawionego progu światła</p>
+</li>
+<li>
+<p><strong>Niebieski LED</strong> – przełączenie styków (załączenie/rozłączenie)</p>
+</li>
+</ul>
+<h3><strong>Montaż</strong></h3>
+<ul>
+<li>
+<p>Na szynie DIN 35 mm</p>
+</li>
+<li>
+<p>Szerokość: 1 moduł (18 mm)</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Dlaczego warto wybrać sterownik CS-01-3</strong></h2>
+<p></p>
+<ul>
+<li>
+<p><strong>Zwiększa autokonsumpcję energii z PV</strong></p>
+</li>
+<li>
+<p><strong>Automatyzuje pracę urządzeń grzewczych</strong></p>
+</li>
+<li>
+<p><strong>Prosty montaż i intuicyjna obsługa</strong></p>
+</li>
+<li>
+<p><strong>Bezpieczna, niepalna obudowa</strong></p>
+</li>
+<li>
+<p>Idealny do domowych i przemysłowych instalacji fotowoltaicznych</p>
+</li>
+</ul>
+<p></p>
+<p></p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567473]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[CS-01-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11976274721" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-34-100-000-lx" price="89.42" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-41-3.4 100 000 lx]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1404-large_default/automat-zmierzchowy-ts-41-34-100-000-lx.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1406-large_default/automat-zmierzchowy-ts-41-34-100-000-lx.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1407-large_default/automat-zmierzchowy-ts-41-34-100-000-lx.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1405-large_default/automat-zmierzchowy-ts-41-34-100-000-lx.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-41-3.4 – sterowanie oświetleniem, roletami i fotowoltaiką</strong></h1>
+<p>Automat zmierzchowy <strong>TS-41-3.4</strong> służy do automatycznego załączania odbiorników przy natężeniu światła w zakresie <strong>100–100 000 lx</strong>, np. <strong>reklam, żaluzji, rolet, instalacji fotowoltaicznych</strong> czy systemów CWU. Urządzenie działa na zasadzie samoczynnego włączania przy zmierzchu i wyłączania o świcie (lub odwrotnie).</p>
+<p>Użytkownicy często wykorzystują automat <strong>TS-41-3.4</strong> w instalacjach fotowoltaicznych do sterowania <strong>cyrkulacją CWU</strong> przy dużym nasłonecznieniu, korzystając ze styków <strong>2–3</strong>.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie automatu TS-41-3.4</strong></h2>
+<p>Idealny do:</p>
+<ul>
+<li>
+<p>reklam i oświetlenia zewnętrznego LED,</p>
+</li>
+<li>
+<p>sterowania roletami, żaluzjami i markizami,</p>
+</li>
+<li>
+<p>systemów fotowoltaicznych (PV, solary),</p>
+</li>
+<li>
+<p>automatyki budynkowej i przemysłowej,</p>
+</li>
+<li>
+<p>systemów CWU zależnych od nasłonecznienia.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Budowa i elementy zestawu</strong></h2>
+<p>Zestaw <strong>Automatu zmierzchowego TS-41-3.4</strong> obejmuje:</p>
+<ul>
+<li>
+<p><strong>Sterownik TS-41</strong> – obudowa niepalna (ABS V0), montaż na szynie DIN 35 mm (1 moduł 18 mm),</p>
+</li>
+<li>
+<p><strong>Czujnik zewnętrzny w puszce (IP65)</strong> – wykonany z niepalnego ABS, z dławikiem i uchwytem do montażu na ścianie lub pionowej powierzchni (2 wkręty w zestawie).</p>
+</li>
+</ul>
+<p>Długość przewodu między sterownikiem a czujnikiem może wynosić <strong>do 1000 m</strong> (dla przewodów 2 × 0,5 mm²).</p>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje i zalety TS-41-3.4</strong></h2>
+<ul>
+<li>
+<p><strong>Zakres regulacji:</strong> 100–100 000 lx (logarytmiczny)</p>
+<ul>
+<li>
+<p>100–1000 lx – sterowanie reklamami i oświetleniem</p>
+</li>
+<li>
+<p>1000–10 000 lx – sterowanie roletami, żaluzjami</p>
+</li>
+<li>
+<p>10 000–100 000 lx – sterowanie instalacjami PV lub CWU</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> do 100 A</p>
+</li>
+<li>
+<p><strong>Styki przekaźnika NO/NC galwanicznie odseparowane</strong> – umożliwiają dowolne konfiguracje połączeń</p>
+</li>
+<li>
+<p><strong>Proporcjonalna histereza</strong> – stabilna praca przy zmiennym oświetleniu</p>
+</li>
+<li>
+<p><strong>Opóźnienie zadziałania ok. 60 s</strong> – odporność na błyski, światła pojazdów itp.</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>zielony – obecność napięcia 230 V,</p>
+</li>
+<li>
+<p>czerwony (mrugający) – przekroczenie progu oświetlenia,</p>
+</li>
+<li>
+<p>niebieski – przełączenie przekaźnika (styk 1-2 lub 2-3).</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i eksploatacja</strong></h2>
+<ul>
+<li>
+<p>Sterownik montowany na <strong>szynie DIN 35 mm</strong>,</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny montowany na ścianie (2 wkręty w zestawie),</p>
+</li>
+<li>
+<p>Zalecane umiejscowienie czujnika – <strong>strona wschodnia lub południowo-wschodnia</strong>,</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy – może to powodować cykliczne włączanie i wyłączanie.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu <strong>TS-41-3.4</strong> może wykonać wyłącznie osoba posiadająca uprawnienia elektryczne. Należy dobrać odpowiednie zabezpieczenia oraz przestrzegać zasad bezpieczeństwa.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567244]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-41-3.4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11755501921" url="https://sklep.mart-electronics.pl/pl/automaty-schodowe/automat-schodowy-st-20" price="51.21" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty schodowe]]></cat>
+    <name><![CDATA[Automat Schodowy ST-20]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1367-large_default/automat-schodowy-st-20.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1366-large_default/automat-schodowy-st-20.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat schodowy ST-20 – czasowe włączanie oświetlenia</strong></h1>
+<p><strong>Automat schodowy ST-20</strong> służy do <strong>włączania i wyłączania oświetlenia</strong> na określony czas przy użyciu wielu równolegle połączonych przycisków dzwonkowych.</p>
+<p>Może współpracować z:</p>
+<ul>
+<li>
+<p><strong>Nieograniczoną liczbą włączników niepodświetlanych</strong></p>
+</li>
+<li>
+<p><strong>Ograniczoną liczbą włączników podświetlanych:</strong></p>
+<ul>
+<li>
+<p>neonówka (1 mA) &lt; 5 szt.</p>
+</li>
+<li>
+<p>LED (0,1 mA) &lt; 50 szt.</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>ST-20 idealnie sprawdzi się w:</p>
+<ul>
+<li>
+<p>Klatkach schodowych</p>
+</li>
+<li>
+<p>Korytarzach</p>
+</li>
+<li>
+<p>Ciągach komunikacyjnych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Tryby pracy</strong></h2>
+<h3><strong>Instalacja 3-żyłowa</strong></h3>
+<ul>
+<li>
+<p>Uruchamianie odbiornika przy wciśnięciu przycisku impulsowego</p>
+</li>
+<li>
+<p>Ustawiane czasy działania: 1 s–60 s, 1 s–6 min, 1 s–60 min</p>
+</li>
+<li>
+<p><strong>Funkcja I:</strong> włączenie/wyłączenie odbiornika na ustawiony czas</p>
+</li>
+<li>
+<p><strong>Funkcja II:</strong> jak funkcja I z dodatkową informacją o końcu czasu (wyłączenie i ponowne włączenie 10 s przed końcem świecenia)</p>
+</li>
+</ul>
+<h3><strong>Instalacja 4-żyłowa</strong></h3>
+<ul>
+<li>
+<p>Uruchamianie odbiornika przy wciśnięciu i puszczeniu przycisku impulsowego</p>
+</li>
+<li>
+<p>Każde wciśnięcie przycisku przedłuża czas działania odbiornika</p>
+</li>
+<li>
+<p><strong>Funkcja I:</strong> włączenie/wyłączenie odbiornika na ustawiony czas</p>
+</li>
+<li>
+<p><strong>Funkcja II:</strong> jak funkcja I z informacją o końcu czasu</p>
+</li>
+<li>
+<p><strong>Funkcja III:</strong> funkcja II z opcją „serwis” – przytrzymanie przycisku &gt;10 s włącza odbiornik na 30 min dla obsługi budynku</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Krótki czas reakcji:</strong> &lt;40 ms</p>
+</li>
+<li>
+<p><strong>Szybka gotowość</strong> do kolejnego naciśnięcia: &gt;200 ms</p>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W), 250 V AC</p>
+</li>
+<li>
+<p><strong>Niski pobór mocy:</strong> 0,5 W</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika (1 NO, 1 NC) galwanicznie odseparowane</p>
+</li>
+<li>
+<p>Funkcja <strong>TEST</strong> – sprawdzenie poprawności podłączenia</p>
+</li>
+<li>
+<p><strong>Regulowany czas wyłączenia:</strong> 1 s–60 s / 1 s–6 min / 1 s–60 min</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia 230 V AC</p>
+</li>
+<li>
+<p>Czerwony – zwarcie styków 1-2 (programowanie)</p>
+</li>
+<li>
+<p>Niebieski – zwarcie styków 2-3 (programowanie)</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu ST-20 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567466]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[ST-20]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11739304606" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-21" price="51.21" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Przekaźniki bistabilne]]></cat>
+    <name><![CDATA[Przekaźnik Bistabilny BR-21]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1493-large_default/przekaznik-bistabilny-br-21.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1494-large_default/przekaznik-bistabilny-br-21.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Przekaźnik bistabilny BR-21 – inteligentne sterowanie odbiornikami</strong></h1>
+<p><strong>Przekaźnik bistabilny BR-21</strong> umożliwia <strong>włączanie i wyłączanie odbiorników</strong> za pomocą wielu równolegle połączonych włączników dzwonkowych.</p>
+<p>Może współpracować z:</p>
+<ul>
+<li>
+<p><strong>Nieograniczoną liczbą włączników niepodświetlanych</strong></p>
+</li>
+<li>
+<p><strong>Ograniczoną liczbą włączników podświetlanych:</strong></p>
+<ul>
+<li>
+<p>neonówka (1 mA) &lt; 5 szt.</p>
+</li>
+<li>
+<p>LED (0,1 mA) &lt; 50 szt.</p>
+</li>
+</ul>
+</li>
+</ul>
+<p></p>
+<h2><strong>Zastosowanie</strong></h2>
+<p>Przekaźnik BR-21 sprawdzi się w:</p>
+<ul>
+<li>
+<p>Klatkach schodowych</p>
+</li>
+<li>
+<p>Korytarzach</p>
+</li>
+<li>
+<p>Pomieszczeniach mieszkalnych</p>
+</li>
+<li>
+<p>Halach produkcyjnych</p>
+</li>
+<li>
+<p>Magazynach</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Tryby pracy</strong></h2>
+<p>BR-21 oferuje <strong>dwa tryby funkcjonalne</strong>, wybierane przyciskiem TEST-MODE:</p>
+<ol>
+<li>
+<p><strong>Standardowy:</strong> impuls 40 ms–2 s włącza/wyłącza odbiornik; impuls &gt;2 s włącza odbiornik na ustawiony czas (możliwość wyłączenia przez włącznik)</p>
+</li>
+<li>
+<p><strong>Alternatywny:</strong> impuls 40 ms–2 s włącza odbiornik na ustawiony czas; impuls &gt;2 s włącza lub wyłącza odbiornik</p>
+</li>
+</ol>
+<p></p>
+<h2><strong>Najważniejsze zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Krótki czas reakcji:</strong> &lt;40 ms</p>
+</li>
+<li>
+<p><strong>Szybka gotowość</strong> do kolejnego naciśnięcia: &gt;200 ms</p>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W), 250 V AC</p>
+</li>
+<li>
+<p><strong>Niski pobór mocy:</strong> 0,5 W</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika (1 NO, 1 NC) galwanicznie odseparowane</p>
+</li>
+<li>
+<p>Funkcja <strong>TEST</strong> – sprawdzenie poprawności podłączenia</p>
+</li>
+<li>
+<p><strong>Regulowany czas wyłączenia:</strong> 1 s–60 s / 1 s–6 min / 1 s–60 min</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia 230 V AC</p>
+</li>
+<li>
+<p>Czerwony – zwarcie styków 1-2 (informacja przy programowaniu)</p>
+</li>
+<li>
+<p>Niebieski – zwarcie styków 2-3 (informacja przy programowaniu)</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Montaż w puszce instalacyjnej</p>
+</li>
+<li>
+<p><strong>Kompaktowe wymiary:</strong> 46 mm × 42 mm × 21 mm (Ø54)</p>
+</li>
+<li>
+<p>Tylna ścianka: schemat podłączenia + kod QR do instrukcji</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie przekaźnika BR-21 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567459]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[BR-21]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11488615417" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-54-2-24v-ac-dc" price="55.28" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-54-2 24V AC DC]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1479-large_default/automat-zmierzchowy-ts-54-2-24v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1478-large_default/automat-zmierzchowy-ts-54-2-24v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1483-large_default/automat-zmierzchowy-ts-54-2-24v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1480-large_default/automat-zmierzchowy-ts-54-2-24v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1482-large_default/automat-zmierzchowy-ts-54-2-24v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1481-large_default/automat-zmierzchowy-ts-54-2-24v-ac-dc.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-54-2 – czujnik zewnętrzny w puszce IP65, sterowanie oświetleniem 24V AC/DC</h2>
+<p>Automat zmierzchowy TS-54-2 przeznaczony jest do samoczynnego włączania odbiorników, takich jak słupki oświetleniowe, oświetlenie ulic, budynków, reklam czy witryn, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Urządzenie pracuje w instalacjach zasilanych napięciem 24V AC/DC. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A zapewniają niezawodne działanie automatu nawet przy dużych obciążeniach.</p>
+<h3>Zastosowanie</h3>
+<p>TS-54-2 sprawdzi się idealnie w:</p>
+<ul>
+<li>
+<p>Słupkach i lampach oświetleniowych 24V AC/DC</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i systemach LED</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy LED, energooszczędne, żarowe, halogenowe</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne 24V AC/DC</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Moc włączania: 16A (4000 W) 250V AC, 16A (384 W) 24V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (jeden styk zwierny – NO) – elastyczne połączenia</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1–10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza – eliminuje cykliczne przełączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 30 s – chroni przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 47 × 54 × 28 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 w puszce z nakrętką do szybkiego montażu (klik), montaż na ścianie lub pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-54-2 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567442]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-54-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11488559258" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-53-2-12v-ac-dc" price="55.28" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-53-2 12V AC DC]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1472-large_default/automat-zmierzchowy-ts-53-2-12v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1477-large_default/automat-zmierzchowy-ts-53-2-12v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1476-large_default/automat-zmierzchowy-ts-53-2-12v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1473-large_default/automat-zmierzchowy-ts-53-2-12v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1474-large_default/automat-zmierzchowy-ts-53-2-12v-ac-dc.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1475-large_default/automat-zmierzchowy-ts-53-2-12v-ac-dc.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-53-2 – czujnik zewnętrzny w puszce IP65, sterowanie oświetleniem 12V AC/DC</h2>
+<p>Automat zmierzchowy TS-53-2 przeznaczony jest do samoczynnego włączania odbiorników, takich jak słupki oświetleniowe, oświetlenie ulic, budynków, reklam czy witryn, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Urządzenie jest przystosowane do pracy w instalacjach zasilanych napięciem 12V AC/DC. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A gwarantują niezawodne działanie automatu nawet przy dużych obciążeniach.</p>
+<h3>Zastosowanie</h3>
+<p>TS-53-2 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Słupkach i lampach oświetleniowych zasilanych 12V AC/DC</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i systemach LED</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy LED, energooszczędne, żarowe, halogenowe</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne 12V AC/DC</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Moc włączania: 16A (4000 W) 250V AC, 16A (384 W) 24V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (jeden styk zwierny – NO) – elastyczne połączenia</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1–10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza – eliminuje cykliczne przełączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 30 s – chroni przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 47 × 54 × 28 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 w puszce z nakrętką do szybkiego montażu (klik), montaż na ścianie lub pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-53-2 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567435]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-53-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11435178898" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-52-4" price="48.77" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-52-4]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1467-large_default/automat-zmierzchowy-ts-52-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1471-large_default/automat-zmierzchowy-ts-52-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1470-large_default/automat-zmierzchowy-ts-52-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1468-large_default/automat-zmierzchowy-ts-52-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1469-large_default/automat-zmierzchowy-ts-52-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1466-large_default/automat-zmierzchowy-ts-52-4.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-52-4 – czujnik zewnętrzny w puszce IP65, sterowanie oświetleniem 9–30V DC</h2>
+<p>Automat zmierzchowy TS-52-4 przeznaczony jest do samoczynnego włączania odbiorników, takich jak słupki oświetleniowe, oświetlenie ulic, budynków, reklam czy witryn, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Urządzenie przystosowane jest do pracy w instalacjach zasilanych napięciem stałym 9–30V DC. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A gwarantują niezawodną pracę automatu nawet przy wysokich obciążeniach.</p>
+<h3>Zastosowanie</h3>
+<p>TS-52-4 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Słupkach i lampach oświetleniowych zasilanych DC</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i systemach LED</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy LED, energooszczędne, żarowe, halogenowe</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne DC 9–30V</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Moc włączania: 5 A, 9–30V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (NO) – elastyczne połączenia</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1–10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza – eliminuje cykliczne przełączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s – chroni przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 36 × 42 × 15 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 w puszce z przepustem gumowym 5 mm, montaż na ścianie lub pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-52-4 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567428]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-52-4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11435125872" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-52-3" price="48.77" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-52-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1461-large_default/automat-zmierzchowy-ts-52-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1465-large_default/automat-zmierzchowy-ts-52-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1464-large_default/automat-zmierzchowy-ts-52-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1462-large_default/automat-zmierzchowy-ts-52-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1463-large_default/automat-zmierzchowy-ts-52-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1460-large_default/automat-zmierzchowy-ts-52-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-52-3 – czujnik zewnętrzny w puszce IP65, sterowanie oświetleniem 9–30V DC</h2>
+<p>Automat zmierzchowy TS-52-3 przeznaczony jest do samoczynnego włączania odbiorników, takich jak słupki oświetleniowe, oświetlenie ulic, budynków, reklam czy witryn, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Urządzenie przystosowane jest do pracy w instalacjach zasilanych napięciem stałym 9–30V DC. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A zapewniają niezawodne działanie automatu nawet przy zmiennym natężeniu oświetlenia.</p>
+<h3>Zastosowanie</h3>
+<p>TS-52-3 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Słupkach i lampach oświetleniowych zasilanych DC</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i systemach LED</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy LED, energooszczędne, żarowe, halogenowe</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne DC 9–30V</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Moc włączania: 5 A, 9–30V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (NO) – możliwość różnorodnych połączeń</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1–10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia – eliminuje cykliczne włączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu oświetlenia</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s chroniące przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 36 × 42 × 15 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 – w puszce z dławikiem, montaż na ścianie lub pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-52-3 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567411]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-52-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11434921833" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-51-4" price="65.85" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-51-4]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1449-large_default/automat-zmierzchowy-ts-51-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1453-large_default/automat-zmierzchowy-ts-51-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1452-large_default/automat-zmierzchowy-ts-51-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1450-large_default/automat-zmierzchowy-ts-51-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1451-large_default/automat-zmierzchowy-ts-51-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1448-large_default/automat-zmierzchowy-ts-51-4.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-51-4 – czujnik w puszce z przepustem gumowym, inteligentne sterowanie oświetleniem 230V</h2>
+<p>Automat zmierzchowy TS-51-4 przeznaczony jest do samoczynnego włączania odbiorników, takich jak oświetlenie uliczne, budynków, reklam czy witryn sklepowych, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Czujnik zewnętrzny w puszce (IP65) z przepustem gumowym 5 mm na tylnej ściance umożliwia montaż na ścianie lub innej pionowej powierzchni za pomocą dwóch wkrętów. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A zapewniają niezawodne działanie automatu nawet przy dużych obciążeniach i zmiennym oświetleniu.</p>
+<h3>Zastosowanie</h3>
+<p>TS-51-4 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i banerach LED</p>
+</li>
+<li>
+<p>Systemach parkingowych i przemysłowych</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (NO) – możliwość różnorodnych połączeń</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1–10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia – eliminuje cykliczne włączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu oświetlenia</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 30 s chroniące przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 47 × 54 × 28 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 w puszce z przepustem gumowym – montaż na ścianie lub pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-51-4 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567404]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-51-4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11419787245" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-51-3" price="65.85" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-51-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1444-large_default/automat-zmierzchowy-ts-51-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1446-large_default/automat-zmierzchowy-ts-51-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1447-large_default/automat-zmierzchowy-ts-51-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1445-large_default/automat-zmierzchowy-ts-51-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1443-large_default/automat-zmierzchowy-ts-51-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1442-large_default/automat-zmierzchowy-ts-51-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-51-3 – czujnik w puszce, inteligentne sterowanie oświetleniem 230V</h2>
+<p>Automat zmierzchowy TS-51-3 przeznaczony jest do samoczynnego włączania odbiorników, takich jak oświetlenie uliczne, budynków, reklam czy witryn sklepowych, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Czujnik zewnętrzny w puszce (IP65) z dławikiem umożliwia montaż na ścianie lub innej pionowej powierzchni za pomocą dwóch wkrętów. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A zapewniają niezawodne działanie automatu nawet przy dużych obciążeniach i zmiennym oświetleniu.</p>
+<h3>Zastosowanie</h3>
+<p>TS-51-3 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i banerach LED</p>
+</li>
+<li>
+<p>Systemach parkingowych i przemysłowych</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (NO) – możliwość różnorodnych połączeń</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1…10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10…100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100…1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia – eliminuje cykliczne włączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu oświetlenia</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 30 s chroniące przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 47 × 54 × 28 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 w puszce z dławikiem – montaż na ścianie lub pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-51-3 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567398]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-51-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11390653626" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-52-2" price="40.64" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-52-2]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1455-large_default/automat-zmierzchowy-ts-52-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1458-large_default/automat-zmierzchowy-ts-52-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1459-large_default/automat-zmierzchowy-ts-52-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1456-large_default/automat-zmierzchowy-ts-52-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1457-large_default/automat-zmierzchowy-ts-52-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1454-large_default/automat-zmierzchowy-ts-52-2.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-52-2 – walcowy czujnik zewnętrzny IP65, sterowanie oświetleniem 9–30V DC</h2>
+<p>Automat zmierzchowy TS-52-2 przeznaczony jest do samoczynnego włączania odbiorników, takich jak słupki oświetleniowe, oświetlenie ulic, budynków, reklam czy witryn, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Urządzenie przystosowane jest do pracy w instalacjach zasilanych napięciem stałym 9–30V DC, co czyni je idealnym rozwiązaniem dla nowoczesnych systemów oświetlenia energooszczędnego. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A zapewniają niezawodne działanie automatu nawet przy zmiennym natężeniu oświetlenia.</p>
+<h3>Zastosowanie</h3>
+<p>TS-52-2 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Słupkach i lampach oświetleniowych zasilanych DC</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i systemach LED</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy LED, energooszczędne, żarowe, halogenowe</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne DC 9–30V</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Moc włączania: 5 A, 9–30V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (NO) – możliwość różnorodnych połączeń</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1–10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia – eliminuje cykliczne włączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu oświetlenia</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s chroniące przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 36 × 42 × 15 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 – walcowy, montaż za pomocą nakrętki do szybkiego montażu</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-52-2 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567381]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-52-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11387250605" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-51-2" price="62.59" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-51-2]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1440-large_default/automat-zmierzchowy-ts-51-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1437-large_default/automat-zmierzchowy-ts-51-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1441-large_default/automat-zmierzchowy-ts-51-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1438-large_default/automat-zmierzchowy-ts-51-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1439-large_default/automat-zmierzchowy-ts-51-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1436-large_default/automat-zmierzchowy-ts-51-2.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-51-2 – walcowy czujnik, inteligentne sterowanie oświetleniem 230V</h2>
+<p>Automat zmierzchowy TS-51-2 przeznaczony jest do samoczynnego włączania odbiorników, takich jak oświetlenie uliczne, budynków, reklam czy witryn sklepowych, z chwilą zapadnięcia zmierzchu i wyłączania ich o świcie.</p>
+<p>Czujnik zewnętrzny o walcowej konstrukcji (IP65) umożliwia prosty i szybki montaż w dowolnym miejscu za pomocą nakrętki typu „klik”. Logarytmiczny zakres regulacji 1–1000 lx oraz duży prąd rozruchowy 100A zapewniają niezawodne działanie automatu nawet przy dużych obciążeniach i zmiennym oświetleniu.</p>
+<h3>Zastosowanie</h3>
+<p>TS-51-2 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków i witryn sklepowych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i banerach LED</p>
+</li>
+<li>
+<p>Systemach parkingowych i przemysłowych</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100A</p>
+</li>
+<li>
+<p>Galwanicznie odseparowany styk przekaźnika (NO) – możliwość różnorodnych połączeń</p>
+</li>
+<li>
+<p>Logarytmiczna regulacja progu załączenia:</p>
+<ul>
+<li>
+<p>1…10 lx – przedział energooszczędny</p>
+</li>
+<li>
+<p>10…100 lx – przedział standardowy</p>
+</li>
+<li>
+<p>100…1000 lx – przedział załączania przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia – eliminuje cykliczne włączanie w pochmurne dni</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu oświetlenia</p>
+</li>
+<li>
+<p>Niebieski – włączenie styków 1-2</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 30 s chroniące przed krótkotrwałymi błyskami światła</p>
+</li>
+<li>
+<p>Wymiary sterownika: 47 × 54 × 28 mm</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Czujnik IP65 z walcową konstrukcją – szybki montaż „klik”</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p>Podłączenie automatu TS-51-2 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567374]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-51-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11237553887" url="https://sklep.mart-electronics.pl/pl/automaty-schodowe/automat-schodowy-st-10" price="55.28" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty schodowe]]></cat>
+    <name><![CDATA[Automat schodowy ST-10]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1365-large_default/automat-schodowy-st-10.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1364-large_default/automat-schodowy-st-10.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat schodowy ST-10 – czasowe włączanie oświetlenia</strong></h1>
+<p><strong>Automat schodowy ST-10</strong> służy do <strong>włączania i wyłączania oświetlenia</strong> na określony czas przy użyciu wielu równolegle połączonych przycisków dzwonkowych.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>ST-10 idealnie sprawdzi się w:</p>
+<ul>
+<li>
+<p>Klatkach schodowych</p>
+</li>
+<li>
+<p>Korytarzach</p>
+</li>
+<li>
+<p>Ciągach komunikacyjnych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Tryby pracy</strong></h2>
+<h3><strong>Instalacja 3-żyłowa</strong></h3>
+<ul>
+<li>
+<p>Uruchamianie odbiornika przy wciśnięciu przycisku impulsowego</p>
+</li>
+<li>
+<p>Ustawiane czasy działania: 0–6 s, 0–6 min, 0–60 min</p>
+</li>
+<li>
+<p><strong>Funkcja I:</strong> włączenie/wyłączenie odbiornika na ustawiony czas</p>
+</li>
+<li>
+<p><strong>Funkcja II:</strong> jak funkcja I, z dodatkową informacją o zbliżającym się końcu czasu (wyłączenie i ponowne włączenie 10 s przed końcem świecenia)</p>
+</li>
+</ul>
+<h3><strong>Instalacja 4-żyłowa</strong></h3>
+<ul>
+<li>
+<p>Uruchamianie odbiornika przy wciśnięciu i puszczeniu przycisku impulsowego</p>
+</li>
+<li>
+<p>Każde wciśnięcie przycisku przedłuża czas działania odbiornika</p>
+</li>
+<li>
+<p><strong>Funkcja I:</strong> włączenie/wyłączenie odbiornika na ustawiony czas</p>
+</li>
+<li>
+<p><strong>Funkcja II:</strong> jak funkcja I, z informacją o końcu czasu</p>
+</li>
+<li>
+<p><strong>Funkcja III:</strong> funkcja II z opcją „serwis” – przytrzymanie przycisku &gt;10 s włącza odbiornik na 30 min dla obsługi budynku</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Najważniejsze zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Krótki czas reakcji:</strong> &lt;40 ms</p>
+</li>
+<li>
+<p><strong>Szybka gotowość</strong> do kolejnego naciśnięcia: &gt;200 ms</p>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W), 250 V AC</p>
+</li>
+<li>
+<p><strong>Niski pobór mocy:</strong> 0,5 W</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika (1 NO, 1 NC) galwanicznie odseparowane</p>
+</li>
+<li>
+<p>Funkcja <strong>TEST</strong> – sprawdzenie poprawności podłączenia</p>
+</li>
+<li>
+<p><strong>Regulowany czas wyłączenia:</strong> 0 s–6 s / 0 s–6 min / 0 s–60 min</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia 230 V AC</p>
+</li>
+<li>
+<p>Czerwony – zwarcie styków 1-2 (programowanie)</p>
+</li>
+<li>
+<p>Niebieski – zwarcie styków 2-3 (programowanie)</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Montaż na szynie DIN TH35</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu ST-10 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567367]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[ST-10]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11162124570" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-1" price="55.28" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-31-1]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1379-large_default/automat-zmierzchowy-ts-31-1.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1381-large_default/automat-zmierzchowy-ts-31-1.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1382-large_default/automat-zmierzchowy-ts-31-1.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1380-large_default/automat-zmierzchowy-ts-31-1.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1378-large_default/automat-zmierzchowy-ts-31-1.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-31-1 – inteligentne włączanie oświetlenia</strong></h1>
+<p><strong>Automat zmierzchowy TS-31-1</strong> służy do <strong>samoczynnego włączania i wyłączania odbiorników</strong>, takich jak oświetlenie ulic, budynków, lamp LED czy reklam. Włącza się o zmierzchu i wyłącza o świcie.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-31-1 sprawdzi się idealnie w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym</p>
+</li>
+<li>
+<p>Oświetleniu budynków</p>
+</li>
+<li>
+<p>Lampach LED</p>
+</li>
+<li>
+<p>Reklamach świetlnych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Rewelacyjnie niski pobór mocy czynnej: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W)</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Precyzyjna regulacja progu zadziałania: 1–1000 lx (logarytmiczna)</p>
+</li>
+<li>
+<p>Stopień ochrony: IP65</p>
+</li>
+<li>
+<p>Obudowa niepalna (ABS)</p>
+</li>
+<li>
+<p>Ekologiczne opakowanie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Regulacja logarytmiczna</strong></h2>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – włączanie reklam</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Sygnalizacja LED</strong></h2>
+<ul>
+<li>
+<p>LED-1 – obecność napięcia na zaciskach LN (1,2)</p>
+</li>
+<li>
+<p>LED-2 – obecność napięcia na odbiorniku (3,4)</p>
+</li>
+<li>
+<p>LED-3 – miganie przy przekroczeniu progu oświetlenia (bez opóźnienia)</p>
+</li>
+<li>
+<p>LED-4 – sygnalizacja stanu odbiornika widoczna również przy zamkniętej pokrywie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż na powierzchni pionowej, na zewnątrz, w świetle promieni słonecznych</p>
+</li>
+<li>
+<p>Dwa nierdzewne wkręty z kołkami do ściany (w zestawie)</p>
+</li>
+<li>
+<p>Pokrywa mocowana czterema nierdzewnymi wkrętami</p>
+</li>
+<li>
+<p>Dławica PG-13,5 do wprowadzenia przewodu</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania 30 s dla ochrony przed chwilowymi zmianami światła</p>
+</li>
+</ul>
+<p><strong>Wskazówka energetyczna:</strong> najlepiej montować od strony wschodniej lub południowo-wschodniej – wcześniejsze wyłączanie odbiornika o świcie zmniejsza koszty energii i chroni środowisko.</p>
+<p><strong>Uwaga:</strong> nie montować bezpośrednio w strumieniu światła lampy, aby uniknąć cyklicznego włączania i wyłączania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-31-1 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567169]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-31-1]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="11027126717" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-2" price="56.90" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-31-2]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1384-large_default/automat-zmierzchowy-ts-31-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1386-large_default/automat-zmierzchowy-ts-31-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1387-large_default/automat-zmierzchowy-ts-31-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1385-large_default/automat-zmierzchowy-ts-31-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1383-large_default/automat-zmierzchowy-ts-31-2.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-31-2 – inteligentne włączanie oświetlenia</strong></h1>
+<p><strong>Automat zmierzchowy TS-31-2</strong> służy do <strong>samoczynnego włączania i wyłączania odbiorników</strong>, takich jak oświetlenie ulic, budynków, lamp LED czy reklam. Włącza się o zmierzchu i wyłącza o świcie.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-31-2 jest idealny do:</p>
+<ul>
+<li>
+<p>Oświetlenia ulic</p>
+</li>
+<li>
+<p>Oświetlenia budynków</p>
+</li>
+<li>
+<p>Lamp LED</p>
+</li>
+<li>
+<p>Reklam świetlnych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Niski pobór mocy czynnej: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W)</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Precyzyjna regulacja progu zadziałania: 1–1000 lx (logarytmiczna)</p>
+</li>
+<li>
+<p>Stopień ochrony: IP65</p>
+</li>
+<li>
+<p>Obudowa niepalna (ABS)</p>
+</li>
+<li>
+<p>Ekologiczne opakowanie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Regulacja logarytmiczna</strong></h2>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – włączanie reklam</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Sygnalizacja LED</strong></h2>
+<ul>
+<li>
+<p>LED-1 – obecność napięcia na zaciskach LN (1,2)</p>
+</li>
+<li>
+<p>LED-2 – obecność napięcia na odbiorniku (3,4)</p>
+</li>
+<li>
+<p>LED-3 – miganie przy przekroczeniu progu oświetlenia (bez opóźnienia)</p>
+</li>
+<li>
+<p>LED-4 – stan odbiornika widoczny również przy zamkniętej pokrywie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż na powierzchni pionowej, na zewnątrz</p>
+</li>
+<li>
+<p>Dwa nierdzewne wkręty z kołkami do ściany (w zestawie)</p>
+</li>
+<li>
+<p>Pokrywa mocowana czterema nierdzewnymi wkrętami</p>
+</li>
+<li>
+<p>Dwie dławice PG-13,5 do wprowadzenia przewodów</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania 30 s chroni przed chwilowymi zmianami światła</p>
+</li>
+</ul>
+<p><strong>Wskazówka energetyczna:</strong> najlepiej montować od strony wschodniej lub południowo-wschodniej, co skraca czas pracy odbiornika rano i zmniejsza koszty energii.</p>
+<p><strong>Uwaga:</strong> nie montować bezpośrednio w strumieniu światła lampy – unikniesz cyklicznego włączania i wyłączania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p>Podłączenie automatu TS-31-2 może wykonać <strong>tylko osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567114]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-31-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10640464770" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-20" price="45.52" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Przekaźniki bistabilne]]></cat>
+    <name><![CDATA[Przekaźnik Bistabilny BR-20]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1489-large_default/przekaznik-bistabilny-br-20.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1490-large_default/przekaznik-bistabilny-br-20.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1491-large_default/przekaznik-bistabilny-br-20.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1492-large_default/przekaznik-bistabilny-br-20.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Przekaźnik bistabilny BR-20 – inteligentne sterowanie odbiornikami</strong></h1>
+<p><strong>Przekaźnik bistabilny BR-20</strong> umożliwia <strong>włączanie i wyłączanie odbiorników</strong> za pomocą wielu równolegle połączonych włączników dzwonkowych.<br />Każde naciśnięcie przycisku zmienia stan przekaźnika – jeśli odbiornik był włączony, naciśnięcie wyłącza go i odwrotnie.</p>
+<p>Może współpracować z:</p>
+<ul>
+<li>
+<p><strong>Nieograniczoną liczbą włączników niepodświetlanych</strong></p>
+</li>
+<li>
+<p><strong>Ograniczoną liczbą włączników podświetlanych:</strong></p>
+<ul>
+<li>
+<p>neonówka (1 mA) &lt; 5 szt.</p>
+</li>
+<li>
+<p>LED (0,1 mA) &lt; 50 szt.</p>
+</li>
+</ul>
+</li>
+</ul>
+<p></p>
+<h2><strong>Zastosowanie</strong></h2>
+<p>Przekaźnik BR-20 sprawdzi się w:</p>
+<ul>
+<li>
+<p>Klatkach schodowych</p>
+</li>
+<li>
+<p>Korytarzach</p>
+</li>
+<li>
+<p>Pomieszczeniach mieszkalnych</p>
+</li>
+<li>
+<p>Halach produkcyjnych</p>
+</li>
+<li>
+<p>Magazynach i innych obiektach</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Najważniejsze cechy i zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Krótki czas reakcji:</strong> &lt;40 ms</p>
+</li>
+<li>
+<p><strong>Szybka gotowość</strong> do kolejnego naciśnięcia: &gt;200 ms</p>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W), 250 V AC</p>
+</li>
+<li>
+<p><strong>Niski pobór mocy:</strong> 0,5 W</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika (1 NO, 1 NC) galwanicznie odseparowane</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia 230 V AC</p>
+</li>
+<li>
+<p>Czerwony – zwarcie styków 1-2</p>
+</li>
+<li>
+<p>Niebieski – zwarcie styków 2-3</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Kompaktowe wymiary:</strong> 46 mm × 42 mm × 21 mm (Ø54)</p>
+</li>
+<li>
+<p>Montaż w puszce instalacyjnej</p>
+</li>
+<li>
+<p>Na tylnej ściance: schemat podłączenia i kod QR do instrukcji</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie przekaźnika BR-20 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567343]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[BR-20]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10636694906" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-11" price="55.28" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Przekaźniki bistabilne]]></cat>
+    <name><![CDATA[Przekaźnik Bistabilny BR-11]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1487-large_default/przekaznik-bistabilny-br-11.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1488-large_default/przekaznik-bistabilny-br-11.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Przekaźnik bistabilny BR-11 – inteligentne sterowanie odbiornikami</strong></h1>
+<p><strong>Przekaźnik bistabilny BR-11</strong> umożliwia <strong>włączanie i wyłączanie odbiorników</strong> wieloma równolegle połączonymi włącznikami dzwonkowymi.<br />Może współpracować z <strong>nieograniczoną liczbą włączników niepodświetlanych</strong> i ograniczoną liczbą włączników podświetlanych:</p>
+<ul>
+<li>
+<p>neon (1 mA) &lt; 5 szt.</p>
+</li>
+<li>
+<p>LED (0,1 mA) &lt; 50 szt.</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Zastosowanie</strong></h2>
+<p>Przekaźnik BR-11 idealnie sprawdzi się w:</p>
+<ul>
+<li>
+<p>klatkach schodowych</p>
+</li>
+<li>
+<p>korytarzach</p>
+</li>
+<li>
+<p>pomieszczeniach mieszkalnych</p>
+</li>
+<li>
+<p>halach produkcyjnych</p>
+</li>
+<li>
+<p>magazynach</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Tryby pracy</strong></h2>
+<p>BR-11 oferuje <strong>dwa tryby funkcjonalne</strong>, wybierane przytrzymaniem przycisku TEST-MODE:</p>
+<ol>
+<li>
+<p><strong>Standardowy:</strong> impuls 40 ms–2 s włącza/wyłącza odbiornik; impuls &gt;2 s włącza odbiornik na czas ustawiony potencjometrem (możliwość wyłączenia przez łącznik)</p>
+</li>
+<li>
+<p><strong>Alternatywny:</strong> impuls 40 ms–2 s włącza odbiornik na ustawiony czas; impuls &gt;2 s włącza lub wyłącza odbiornik</p>
+</li>
+</ol>
+<p></p>
+<h2><strong>Najważniejsze zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Krótki czas reakcji:</strong> &lt;40 ms</p>
+</li>
+<li>
+<p><strong>Szybka gotowość:</strong> &gt;200 ms</p>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W), 250 V AC</p>
+</li>
+<li>
+<p><strong>Niski pobór mocy:</strong> 0,5 W</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika (1 NO, 1 NC) galwanicznie odseparowane</p>
+</li>
+<li>
+<p>Funkcja TEST – sprawdzenie poprawności podłączenia</p>
+</li>
+<li>
+<p><strong>Regulowany czas wyłączenia:</strong> 1 s–60 s / 1 s–6 min / 1 s–60 min</p>
+</li>
+<li>
+<p><strong>LED:</strong></p>
+<ul>
+<li>
+<p>zielony – obecność napięcia 230 V AC</p>
+</li>
+<li>
+<p>czerwony – zwarcie styków 1-2 (informacja przy programowaniu)</p>
+</li>
+<li>
+<p>niebieski – zwarcie styków 2-3 (informacja przy programowaniu)</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Montaż na szynie DIN TH35</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie przekaźnika BR-11 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>doborze właściwych zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567336]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[BR-11]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10533884243" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-10" price="43.08" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Przekaźniki bistabilne]]></cat>
+    <name><![CDATA[Przekaźnik Bistabilny BR-10]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1511-large_default/przekaznik-bistabilny-br-10.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1513-large_default/przekaznik-bistabilny-br-10.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1512-large_default/przekaznik-bistabilny-br-10.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1486-large_default/przekaznik-bistabilny-br-10.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1484-large_default/przekaznik-bistabilny-br-10.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Przekaźnik bistabilny BR-10 – inteligentne włączanie i wyłączanie odbiorników</strong></h1>
+<p><strong>Przekaźnik bistabilny BR-10</strong> umożliwia <strong>włączanie i wyłączanie odbiorników</strong> przy użyciu wielu równolegle połączonych włączników dzwonkowych.<br />Każde naciśnięcie przycisku zmienia stan przekaźnika – jeśli odbiornik był włączony, naciśnięcie wyłącza go i odwrotnie.</p>
+<p>Urządzenie może współpracować z nieograniczoną liczbą włączników niepodświetlanych oraz ograniczoną liczbą włączników podświetlanych:</p>
+<ul>
+<li>
+<p>neonówka (1 mA) &lt; 5 szt.</p>
+</li>
+<li>
+<p>LED (0,1 mA) &lt; 50 szt.</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Zastosowanie</strong></h2>
+<p>Przekaźnik BR-10 sprawdzi się w:</p>
+<ul>
+<li>
+<p>klatkach schodowych</p>
+</li>
+<li>
+<p>korytarzach</p>
+</li>
+<li>
+<p>pomieszczeniach mieszkalnych</p>
+</li>
+<li>
+<p>halach produkcyjnych</p>
+</li>
+<li>
+<p>magazynach i innych obiektach przemysłowych</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Typy odbiorników, które można podłączyć</strong></h2>
+<ul>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+<li>
+<p>Lampy:</p>
+<ul>
+<li>
+<p>żarowe</p>
+</li>
+<li>
+<p>halogenowe</p>
+</li>
+<li>
+<p>jarzeniowe</p>
+</li>
+<li>
+<p>energooszczędne</p>
+</li>
+<li>
+<p>LED</p>
+</li>
+</ul>
+</li>
+</ul>
+<p></p>
+<h2><strong>Najważniejsze cechy i zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Krótki czas reakcji</strong> na naciśnięcie: &lt;40 ms</p>
+</li>
+<li>
+<p><strong>Szybka gotowość</strong> do kolejnego naciśnięcia: &gt;200 ms</p>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W) przy 250 V AC</p>
+</li>
+<li>
+<p><strong>Niewielki pobór mocy:</strong> 0,5 W</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika (1 NO, 1 NC) galwanicznie odseparowane – umożliwia różne konfiguracje połączeń</p>
+</li>
+<li>
+<p><strong>Funkcja TEST</strong> – sprawdzenie poprawności podłączenia instalacji</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia 230 V AC na zaciskach L/N</p>
+</li>
+<li>
+<p>Czerwony – zwarcie styków 1-2</p>
+</li>
+<li>
+<p>Niebieski – zwarcie styków 2-3</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Montaż na szynie DIN TH35</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie przekaźnika BR-10 może wykonać wyłącznie <strong>osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong> zgodnie z obowiązującymi normami.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567329]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[BR-10]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10478580013" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-2-g4-galwaniczny-100-000lx" price="59.34" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-31-2-G.4 GALWANICZNY 100 000lx]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1393-large_default/automat-zmierzchowy-ts-31-2-g4-galwaniczny-100-000lx.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1394-large_default/automat-zmierzchowy-ts-31-2-g4-galwaniczny-100-000lx.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1395-large_default/automat-zmierzchowy-ts-31-2-g4-galwaniczny-100-000lx.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1>Automat zmierzchowy TS-31-2-G.4 – inteligentne sterowanie oświetleniem 230V</h1>
+<p>Automat zmierzchowy TS-31-2-G.4 przeznaczony jest do samoczynnego załączania odbiorników przy dużych natężeniach oświetlenia, np. reklamy, żaluzje, instalacje fotowoltaiczne, z chwilą zapadnięcia zmierzchu i wyłączania o świcie lub odwrotnie. Urządzenie oszczędza energię elektryczną, zapewniając precyzyjne sterowanie oświetleniem i instalacjami zewnętrznymi.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-31-2-G.4 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p><strong>Oświetleniu ulicznym 230V</strong></p>
+</li>
+<li>
+<p><strong>Oświetleniu budynków</strong></p>
+</li>
+<li>
+<p><strong>Lampach LED i energooszczędnych</strong></p>
+</li>
+<li>
+<p><strong>Reklamach świetlnych, banerach LED, żaluzjach, roletach i instalacjach fotowoltaicznych</strong></p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Niski pobór mocy: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W)</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p><strong>Dowolność połączeń:</strong> styki przekaźnika wykonawczego są galwanicznie odseparowane, umożliwiając połączenia w różnych konfiguracjach (1 styk zwierny – NO, 1 styk rozwierny – NC)</p>
+</li>
+<li>
+<p>Precyzyjna regulacja progu zadziałania: 100–100 000 lx (logarytmiczna)</p>
+</li>
+<li>
+<p>Stopień ochrony: IP65</p>
+</li>
+<li>
+<p>Obudowa niepalna (ABS)</p>
+</li>
+<li>
+<p>Ekologiczne opakowanie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Precyzyjna regulacja logarytmiczna</strong></h2>
+<ul>
+<li>
+<p>100–1 000 lx – przedział standardowy, załączania/wyłączania reklam itp.</p>
+</li>
+<li>
+<p>1 000–10 000 lx – przedział załączania/wyłączania żaluzji, rolet itp.</p>
+</li>
+<li>
+<p>10 000–100 000 lx – przedział załączania/wyłączania instalacji fotowoltaicznych itp.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Sygnalizacja LED</strong></h2>
+<ul>
+<li>
+<p><strong>LED 1:</strong> obecność napięcia na zaciskach LN (1,2)</p>
+</li>
+<li>
+<p><strong>LED 2:</strong> styki 3,4 zwarte</p>
+</li>
+<li>
+<p><strong>LED 3:</strong> styki 4,5 zwarte</p>
+</li>
+<li>
+<p><strong>LED 4:</strong> miganie przy przekroczeniu progu oświetlenia</p>
+</li>
+<li>
+<p><strong>LED 5:</strong> sygnalizacja stanu odbiornika widoczna również przy zamkniętej pokrywie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż na powierzchni pionowej, na zewnątrz, w świetle promieni słonecznych</p>
+</li>
+<li>
+<p>Dwa nierdzewne wkręty z kołkami do ściany (w zestawie)</p>
+</li>
+<li>
+<p>Pokrywa mocowana czterema nierdzewnymi wkrętami</p>
+</li>
+<li>
+<p>Dwie dławice PG-13,5 do wprowadzenia przewodu</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania 30 s dla ochrony przed chwilowymi zmianami światła</p>
+</li>
+<li>
+<p>Najkorzystniej montować od strony wschodniej lub południowo-wschodniej – wcześniejsze wyłączanie odbiornika zmniejsza koszty energii i chroni środowisko</p>
+</li>
+</ul>
+<p><strong>Uwaga:</strong> Nie montować bezpośrednio w strumieniu światła lampy, aby uniknąć cyklicznego włączania i wyłączania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-31-2-G.4 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567220]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-31-2-G.4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10063937156" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-43-4" price="83.73" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-43-4]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1432-large_default/automat-zmierzchowy-ts-43-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1434-large_default/automat-zmierzchowy-ts-43-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1435-large_default/automat-zmierzchowy-ts-43-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1433-large_default/automat-zmierzchowy-ts-43-4.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-43-4 – inteligentne sterowanie oświetleniem 230V</h2>
+<p>Automat zmierzchowy TS-43-4 przeznaczony jest do samoczynnego włączania odbiorników, takich jak reklamy, witryny czy oświetlenie dekoracyjne, z chwilą zapadnięcia zmierzchu i wyłączania w astronomicznym środku nocy. Moment wyłączenia można regulować ±2h od środka nocy, co pozwala dopasować pracę oświetlenia do zmiennych warunków świetlnych.</p>
+<p>Automat TS-43-4 wyposażony jest w styki galwanicznie odseparowane (NO, NC), umożliwiające różnorodne konfiguracje połączeń. Pokrętło regulacji progu zadziałania o charakterystyce logarytmicznej 1–1000 lx pozwala na precyzyjne ustawienie punktu włączania oświetlenia. Duży prąd rozruchowy 100A zapewnia niezawodne działanie nawet przy wysokich obciążeniach.</p>
+<h3>Zastosowanie</h3>
+<p>TS-43-4 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu reklamowym i witrynach sklepowych</p>
+</li>
+<li>
+<p>Lampach LED i energooszczędnych</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Systemach przemysłowych i parkingowych</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy żarowe, halogenowe, jarzeniowe, LED i energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Logarytmiczna regulacja załączenia: 1…10…100…1000 lx</p>
+</li>
+<li>
+<p>Wyłączenie: astronomiczny środek nocy z korekcją ±2h</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Wysoka odporność na prąd udarowy: 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika galwanicznie odseparowane (NO, NC) – umożliwiają dowolne konfiguracje połączeń</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Niebieski – przełączenia przekaźnika (styk 1–2 / 2–3)</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu zadziałania</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s, chroniące przed chwilowymi błyskami światła</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Montaż sterownika na szynie 35 mm – 1 moduł 18 mm</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny IP65 w puszce z gumowym przepustem 5 mm, do montażu na ścianie lub innej pionowej powierzchni (w zestawie wkręty)</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p></p>
+<p>Podłączenie automatu TS-43-4 może wykonać wyłącznie osoba posiadająca odpowiednie uprawnienia elektryczne. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567312]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-43-4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10063724843" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-43-3" price="83.73" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-43-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1428-large_default/automat-zmierzchowy-ts-43-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1430-large_default/automat-zmierzchowy-ts-43-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1431-large_default/automat-zmierzchowy-ts-43-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1429-large_default/automat-zmierzchowy-ts-43-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-43-3 – inteligentne sterowanie oświetleniem 230V</h2>
+<p>Automat zmierzchowy TS-43-3 przeznaczony jest do samoczynnego włączania odbiorników, takich jak reklamy, witryny czy oświetlenie dekoracyjne, z chwilą zapadnięcia zmierzchu i wyłączania w astronomicznym środku nocy. Moment wyłączenia można regulować ±2h od środka nocy, co pozwala dopasować pracę oświetlenia do zmiennych warunków świetlnych.</p>
+<p>Automat TS-43-3 wyposażony jest w styki galwanicznie odseparowane (NO, NC), umożliwiające różnorodne konfiguracje połączeń. Pokrętło regulacji progu zadziałania o charakterystyce logarytmicznej 1–1000 lx pozwala na precyzyjne ustawienie punktu włączania oświetlenia. Duży prąd rozruchowy 100A zapewnia niezawodne działanie nawet przy wysokich obciążeniach.</p>
+<h3>Zastosowanie</h3>
+<p>TS-43-3 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu reklamowym i witrynach sklepowych</p>
+</li>
+<li>
+<p>Lampach LED i energooszczędnych</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Systemach przemysłowych i parkingowych</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy żarowe, halogenowe, jarzeniowe, LED i energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Logarytmiczna regulacja załączenia: 1…10…100…1000 lx</p>
+</li>
+<li>
+<p>Wyłączenie: astronomiczny środek nocy z korekcją ±2h</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Wysoka odporność na prąd udarowy: 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika galwanicznie odseparowane (NO, NC) – umożliwiają dowolne konfiguracje połączeń</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Niebieski – przełączenia przekaźnika (styk 1–2 / 2–3)</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu zadziałania</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s, chroniące przed chwilowymi błyskami światła</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Montaż sterownika na szynie 35 mm – 1 moduł 18 mm</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny IP65 w puszce z dławikiem do montażu na ścianie lub innej pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p>Podłączenie automatu TS-43-3 może wykonać wyłącznie osoba posiadająca odpowiednie uprawnienia elektryczne. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567305]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-43-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10063590080" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-43-2" price="83.73" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-43-2]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1425-large_default/automat-zmierzchowy-ts-43-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1426-large_default/automat-zmierzchowy-ts-43-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1427-large_default/automat-zmierzchowy-ts-43-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1424-large_default/automat-zmierzchowy-ts-43-2.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2>Automat zmierzchowy TS-43-2 – inteligentne sterowanie oświetleniem 230V</h2>
+<p>Automat zmierzchowy TS-43-2 przeznaczony jest do samoczynnego włączania odbiorników, takich jak reklamy, witryny czy oświetlenie dekoracyjne, z chwilą zapadnięcia zmierzchu i wyłączenia w astronomicznym środku nocy. Moment wyłączenia można regulować ±2h od środka nocy, co pozwala dostosować pracę do zmieniających się warunków świetlnych.</p>
+<p>Innowacyjna konstrukcja automatu TS-43-2 gwarantuje optymalne, ekonomiczne i ekologiczne sterowanie oświetleniem. Styki przekaźnika wykonawczego (NO, NC) są galwanicznie odseparowane, co umożliwia dowolną konfigurację połączeń. Czujnik zewnętrzny posiada charakterystykę zbliżoną do ludzkiego oka, a pokrętło regulacji progu zadziałania pozwala na precyzyjne ustawienie w logarytmicznym zakresie 1–1000 lx.</p>
+<h3>Zastosowanie</h3>
+<p>TS-43-2 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu reklamowym i witrynach sklepowych</p>
+</li>
+<li>
+<p>Lampach LED i energooszczędnych</p>
+</li>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Systemach przemysłowych i parkingowych</p>
+</li>
+</ul>
+<h3>Obsługiwane odbiorniki</h3>
+<ul>
+<li>
+<p>Lampy żarowe, halogenowe, jarzeniowe, LED i energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h3>Najważniejsze funkcje</h3>
+<ul>
+<li>
+<p>Logarytmiczna regulacja załączenia: 1…10…100…1000 lx</p>
+</li>
+<li>
+<p>Wyłączenie: astronomiczny środek nocy z korekcją ±2h</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy – odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Styki przekaźnika galwanicznie odseparowane (NO, NC)</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Niebieski – przełączenie przekaźnika (styk 1–2 / 2–3)</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s chroniące przed chwilowymi błyskami światła</p>
+</li>
+</ul>
+<h3>Montaż i instalacja</h3>
+<ul>
+<li>
+<p>Montaż sterownika na szynie 35 mm – 1 moduł 18 mm</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny IP65, średnica 9,9 mm, długość 35 mm, przewód 1 m, szybki montaż (klik)</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (przekrój 2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy</p>
+</li>
+</ul>
+<h3>Bezpieczeństwo</h3>
+<p>Podłączenie automatu TS-43-2 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567299]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-43-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10060803298" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-4" price="75.60" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-41-4]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1408-large_default/automat-zmierzchowy-ts-41-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1410-large_default/automat-zmierzchowy-ts-41-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1411-large_default/automat-zmierzchowy-ts-41-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1409-large_default/automat-zmierzchowy-ts-41-4.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-41-4 – inteligentne sterowanie oświetleniem i reklamami 230V</strong></h1>
+<p>Automat zmierzchowy <strong>TS-41-4</strong> to niezawodne urządzenie do <strong>automatycznego załączania i wyłączania odbiorników</strong> (np. oświetlenia ulicznego, budynków, reklam, banerów LED) w zależności od natężenia światła. Pracuje w logarytmicznym zakresie <strong>1–1000 lx</strong>, reagując na zmierzch i świt lub w trybie odwrotnym.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie automatu TS-41-4</strong></h2>
+<p>Automat idealnie sprawdzi się w:</p>
+<ul>
+<li>
+<p>oświetleniu ulicznym i drogowym,</p>
+</li>
+<li>
+<p>oświetleniu elewacji i budynków,</p>
+</li>
+<li>
+<p>reklamach i banerach świetlnych LED,</p>
+</li>
+<li>
+<p>systemach sterowania zewnętrznego 230V,</p>
+</li>
+<li>
+<p>instalacjach przemysłowych i komercyjnych.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Budowa i elementy zestawu</strong></h2>
+<p>W skład automatu zmierzchowego <strong>TS-41-4</strong> wchodzą:</p>
+<ul>
+<li>
+<p><strong>Sterownik TS-41</strong> – wykonany z niepalnego tworzywa ABS (V0), montowany na szynie DIN 35 mm (1 moduł, 18 mm),</p>
+</li>
+<li>
+<p><strong>Czujnik zewnętrzny (IP65)</strong> – obudowa niepalna (ABS), wyposażona w <strong>przepust gumowy 5 mm</strong> z tyłu, umożliwiający szczelne wprowadzenie przewodu.</p>
+</li>
+</ul>
+<p>Czujnik montuje się na ścianie lub pionowej powierzchni za pomocą <strong>dwóch wkrętów (w zestawie)</strong>.<br />Długość przewodu łączącego sterownik z czujnikiem może wynosić <strong>do 1000 m</strong> (dla przewodów 2 × 0,5 mm²).</p>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje i zalety</strong></h2>
+<ul>
+<li>
+<p><strong>Logarytmiczny zakres regulacji:</strong> 1–1000 lx</p>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny,</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy,</p>
+</li>
+<li>
+<p>100–1000 lx – sterowanie odbiornikami o dużym oświetleniu.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p><strong>Odporność na prąd udarowy:</strong> do 100 A</p>
+</li>
+<li>
+<p><strong>Styki NO/NC galwanicznie odseparowane</strong> – umożliwiają dowolne konfiguracje połączeń</p>
+</li>
+<li>
+<p><strong>Proporcjonalna histereza</strong> – zapobiega częstym przełączeniom przy zmiennym świetle</p>
+</li>
+<li>
+<p><strong>Opóźnienie zadziałania ok. 60 s</strong> – zabezpiecza przed błyskami, światłami pojazdów itp.</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>zielony LED – napięcie zasilania 230 V,</p>
+</li>
+<li>
+<p>czerwony LED (migający) – przekroczenie progu oświetlenia,</p>
+</li>
+<li>
+<p>niebieski LED – załączenie lub rozłączenie przekaźnika (styk 1–2 lub 2–3).</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i eksploatacja</strong></h2>
+<ul>
+<li>
+<p>Montaż sterownika na <strong>szynie DIN 35 mm</strong> (1 moduł 18 mm),</p>
+</li>
+<li>
+<p>Montaż czujnika zewnętrznego na ścianie (2 wkręty w zestawie),</p>
+</li>
+<li>
+<p>Zalecany montaż od strony <strong>wschodniej lub południowo-wschodniej</strong> – zapewnia wcześniejsze wyłączenie o świcie i mniejsze zużycie energii,</p>
+</li>
+<li>
+<p><strong>Nie montować</strong> czujnika w bezpośrednim strumieniu światła lampy, aby uniknąć cyklicznego przełączania.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu <strong>TS-41-4</strong> może wykonać wyłącznie <strong>osoba z uprawnieniami elektrycznymi</strong>.<br />Należy dobrać właściwe zabezpieczenia i przestrzegać zasad instalacji elektrycznych.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567282]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-41-4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10009195236" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-42-3" price="83.73" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-42-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1417-large_default/automat-zmierzchowy-ts-42-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1418-large_default/automat-zmierzchowy-ts-42-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1419-large_default/automat-zmierzchowy-ts-42-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1416-large_default/automat-zmierzchowy-ts-42-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2><strong>Automat zmierzchowy TS-42-3 – inteligentne sterowanie oświetleniem 230V</strong></h2>
+<p>Automat zmierzchowy <strong>TS-42-3</strong> przeznaczony jest do <strong>samoczynnego włączania i wyłączania odbiorników</strong> takich jak oświetlenie ulic, budynków, reklam itp. z chwilą zapadnięcia zmierzchu i wyłączania go o świcie lub odwrotnie.</p>
+<p>Dzięki <strong>dwóm niezależnym progom załączenia i wyłączenia</strong>, sterowanie oświetleniem jest precyzyjne, ekonomiczne i ekologiczne. Czujnik posiada charakterystykę zbliżoną do ludzkiego oka, eliminując problemy histerezy typowe dla standardowych automatów.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-42-3 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków</p>
+</li>
+<li>
+<p>Lampach LED i energooszczędnych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i banerach LED</p>
+</li>
+<li>
+<p>Systemach parkingowych i przemysłowych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Niski pobór mocy: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Dowolność połączeń: styki przekaźnika wykonawczego galwanicznie odseparowane (1 styk zwierny – NO, 1 styk rozwierny – NC)</p>
+</li>
+<li>
+<p><strong>Dwa niezależne progi załączenia i wyłączenia</strong> – logarytmiczna regulacja:</p>
+<ul>
+<li>
+<p>Załączenie: 1…10…100 lx</p>
+</li>
+<li>
+<p>Wyłączenie: 1…10…100 lx</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+<li>
+<p>Czerwony (ciągły) – natężenie między progami</p>
+</li>
+<li>
+<p>Niebieski – przełączenia przekaźnika (styk 1–2 / 2–3)</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż sterownika na szynie 35 mm – 1 moduł 18 mm</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny IP65 w puszce z dławikiem do montażu na ścianie lub innej pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (przekrój 2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s chroniące przed chwilowymi błyskami światła</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-42-3 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567268]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-42-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10009193012" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-42-4" price="83.73" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-42-4]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1420-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1422-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1423-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1421-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2><strong>Automat zmierzchowy TS-42-4 – inteligentne sterowanie oświetleniem 230V</strong></h2>
+<p>Automat zmierzchowy <strong>TS-42-4</strong> przeznaczony jest do <strong>samoczynnego włączania i wyłączania odbiorników</strong>, takich jak oświetlenie ulic, budynków, reklam itp., z chwilą zapadnięcia zmierzchu i wyłączania go o świcie lub odwrotnie.</p>
+<p>Dzięki <strong>dwóm niezależnym progom załączenia i wyłączenia</strong>, sterowanie oświetleniem jest precyzyjne, ekonomiczne i ekologiczne. Czujnik posiada charakterystykę zbliżoną do ludzkiego oka, eliminując problemy histerezy typowe dla standardowych automatów.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-42-4 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków</p>
+</li>
+<li>
+<p>Lampach LED i energooszczędnych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i banerach LED</p>
+</li>
+<li>
+<p>Systemach parkingowych i przemysłowych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Niski pobór mocy: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Dowolność połączeń: styki przekaźnika wykonawczego galwanicznie odseparowane (1 styk zwierny – NO, 1 styk rozwierny – NC)</p>
+</li>
+<li>
+<p><strong>Dwa niezależne progi załączenia i wyłączenia</strong> – logarytmiczna regulacja:</p>
+<ul>
+<li>
+<p>Załączenie: 1…10…100 lx</p>
+</li>
+<li>
+<p>Wyłączenie: 1…10…100 lx</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+<li>
+<p>Czerwony (ciągły) – natężenie między progami</p>
+</li>
+<li>
+<p>Niebieski – przełączenia przekaźnika (styk 1–2 / 2–3)</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż sterownika na szynie 35 mm – 1 moduł 18 mm</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny IP65 w puszce z przepustem gumowym 5 mm do montażu na ścianie lub innej pionowej powierzchni</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (przekrój 2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s chroniące przed chwilowymi błyskami światła</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-42-4 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567275]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-42-4]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="10009117921" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-42-2" price="83.73" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-42-2]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1412-large_default/automat-zmierzchowy-ts-42-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1414-large_default/automat-zmierzchowy-ts-42-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1415-large_default/automat-zmierzchowy-ts-42-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1413-large_default/automat-zmierzchowy-ts-42-2.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h2><strong>Automat zmierzchowy TS-42-2 – inteligentne sterowanie oświetleniem 230V</strong></h2>
+<p>Automat zmierzchowy <strong>TS-42-2</strong> przeznaczony jest do <strong>samoczynnego włączania i wyłączania odbiorników</strong> takich jak oświetlenie ulic, budynków, reklam itp. z chwilą zapadnięcia zmierzchu i wyłączania go o świcie lub odwrotnie.</p>
+<p>Innowacyjna konstrukcja z <strong>dwoma niezależnymi progami załączenia i wyłączenia</strong> zapewnia optymalną pracę, eliminując histerezę typową dla standardowych automatów.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-42-2 sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym i ogrodowym</p>
+</li>
+<li>
+<p>Oświetleniu budynków</p>
+</li>
+<li>
+<p>Lampach LED i energooszczędnych</p>
+</li>
+<li>
+<p>Reklamach świetlnych i banerach LED</p>
+</li>
+<li>
+<p>Systemach parkingowych i przemysłowych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Niski pobór mocy: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Dowolność połączeń: styki przekaźnika wykonawczego galwanicznie odseparowane (1 styk zwierny – NO, 1 styk rozwierny – NC)</p>
+</li>
+<li>
+<p><strong>Dwa niezależne progi załączenia i wyłączenia</strong> – precyzyjna logarytmiczna regulacja:</p>
+<ul>
+<li>
+<p>Załączenie: 1…10…100 lx</p>
+</li>
+<li>
+<p>Wyłączenie: 1…10…100 lx</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Proporcjonalna histereza zależna od natężenia oświetlenia</p>
+</li>
+<li>
+<p>Sygnalizacja LED:</p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia zasilania 230 V AC</p>
+</li>
+<li>
+<p>Czerwony (pulsujący) – przekroczenie ustawionego progu</p>
+</li>
+<li>
+<p>Czerwony (ciągły) – natężenie między progami</p>
+</li>
+<li>
+<p>Niebieski – przełączenia przekaźnika (styk 1–2 / 2–3)</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż sterownika na szynie 35 mm – 1 moduł 18 mm</p>
+</li>
+<li>
+<p>Czujnik zewnętrzny IP65 z nakrętką „klik” do szybkiego montażu</p>
+</li>
+<li>
+<p>Długość przewodów między sterownikiem a czujnikiem do 1000 m (przekrój 2 × 0,5 mm²)</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania ok. 60 s chroniące przed chwilowymi błyskami światła</p>
+</li>
+<li>
+<p>Najkorzystniejszy montaż od strony wschodniej lub południowo-wschodniej</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-42-2 może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567251]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-42-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="9401075479" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-2-g-galwaniczny" price="59.34" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-31-2-G GALWANICZNY]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1388-large_default/automat-zmierzchowy-ts-31-2-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1389-large_default/automat-zmierzchowy-ts-31-2-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1390-large_default/automat-zmierzchowy-ts-31-2-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1391-large_default/automat-zmierzchowy-ts-31-2-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1392-large_default/automat-zmierzchowy-ts-31-2-g-galwaniczny.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1>Automat zmierzchowy TS-31-2-G – inteligentne sterowanie oświetleniem 230V</h1>
+<p>Automat zmierzchowy TS-31-2-G to nowoczesny <strong>sterownik oświetlenia LED</strong> i lamp ulicznych, który automatycznie włącza i wyłącza odbiorniki oświetlenia w zależności od natężenia światła. Idealny do <strong>inteligentnego włączania lamp</strong>, reklam świetlnych i oświetlenia budynków. Urządzenie działa o zmierzchu i świcie, oszczędzając energię elektryczną.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-31-2-G sprawdzi się doskonale w:</p>
+<ul>
+<li>
+<p><strong>Oświetleniu ulicznym 230V</strong></p>
+</li>
+<li>
+<p><strong>Oświetleniu budynków</strong></p>
+</li>
+<li>
+<p><strong>Lampach LED i energooszczędnych</strong></p>
+</li>
+<li>
+<p><strong>Reklamach świetlnych i banerach LED</strong></p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, LED, energooszczędne</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Niski pobór mocy: 0,2 W</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W)</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p><strong>Dowolność połączeń:</strong> styki przekaźnika wykonawczego są galwanicznie odseparowane, umożliwiając połączenia w różnych konfiguracjach (1 styk zwierny – NO, 1 styk rozwierny – NC)</p>
+</li>
+<li>
+<p>Precyzyjna regulacja progu zadziałania: 1–1000 lx (logarytmiczna)</p>
+</li>
+<li>
+<p>Stopień ochrony: IP65</p>
+</li>
+<li>
+<p>Obudowa niepalna (ABS)</p>
+</li>
+<li>
+<p>Ekologiczne opakowanie</p>
+</li>
+</ul>
+<p></p>
+<h2><strong>Regulacja logarytmiczna progu światła</strong></h2>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – włączanie reklam i oświetlenia LED</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Sygnalizacja LED</strong></h2>
+<ul>
+<li>
+<p><strong>LED 1:</strong> obecność napięcia na zaciskach LN (1,2)</p>
+</li>
+<li>
+<p><strong>LED 2:</strong> styki 3,4 zwarte</p>
+</li>
+<li><strong>LED 3: </strong>styki 4,5 zwarte</li>
+<li>
+<p><strong>LED 4:</strong> miganie przy przekroczeniu progu oświetlenia</p>
+</li>
+<li>
+<p><strong>LED 5:</strong> sygnalizacja stanu odbiornika widoczna również przy zamkniętej pokrywie</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Montaż na powierzchni pionowej, na zewnątrz, w świetle promieni słonecznych</p>
+</li>
+<li>
+<p>Dwa nierdzewne wkręty z kołkami do ściany (w zestawie)</p>
+</li>
+<li>
+<p>Pokrywa mocowana czterema nierdzewnymi wkrętami</p>
+</li>
+<li>
+<p>Dwie dławice PG-13,5 do wprowadzenia przewodu</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania 30 s dla ochrony przed chwilowymi zmianami światła</p>
+</li>
+<li>
+<p>Najkorzystniej montować od strony wschodniej lub południowo-wschodniej – wcześniejsze wyłączanie odbiornika zmniejsza koszty energii i chroni środowisko</p>
+</li>
+</ul>
+<p><strong>Uwaga:</strong> Nie montować bezpośrednio w strumieniu światła lampy, aby uniknąć cyklicznego włączania i wyłączania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-31-2-G może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o prawidłowym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567121]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-31-2-G]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="9367802322" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-21" price="43.08" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-21]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1368-large_default/automat-zmierzchowy-ts-21.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1369-large_default/automat-zmierzchowy-ts-21.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1370-large_default/automat-zmierzchowy-ts-21.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1371-large_default/automat-zmierzchowy-ts-21.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1372-large_default/automat-zmierzchowy-ts-21.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-21 – inteligentne włączanie oświetlenia</strong></h1>
+<p><strong>Automat zmierzchowy TS-21</strong> służy do <strong>samoczynnego włączania i wyłączania odbiorników</strong>, takich jak oświetlenie ulic, budynków, reklam itp., w zależności od natężenia światła – włącza się o zmierzchu i wyłącza o świcie.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-21 idealnie sprawdzi się w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym</p>
+</li>
+<li>
+<p>Oświetleniu budynków</p>
+</li>
+<li>
+<p>Reklamach świetlnych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Precyzyjna nastawa progu zadziałania: 1–1000 lx (logarytmiczna)</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W), 250 V AC; 16 A (384 W), 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Stopień ochrony: IP54</p>
+</li>
+<li>
+<p>Obudowa niepalna (PE)</p>
+</li>
+<li>
+<p>Ekologiczne opakowanie</p>
+</li>
+<li>
+<p>Szybki montaż typu „klik”</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Regulacja logarytmiczna</strong></h2>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – włączanie reklam</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Sygnalizacja LED</strong></h2>
+<ul>
+<li>
+<p>Zielony LED – obecność napięcia na zaciskach 1-2</p>
+</li>
+<li>
+<p>Zielony LED – obecność napięcia na zaciskach 3-4</p>
+</li>
+<li>
+<p>LED – przekroczenie ustawionego progu natężenia światła (bez opóźnienia)</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Dwa wkręty mocujące do ściany wraz z kołkami (w zestawie)</p>
+</li>
+<li>
+<p>Pokrywa montowana na zatrzaski typu „klik”, łatwe zdejmowanie płaskim śrubokrętem</p>
+</li>
+<li>
+<p>Cztery zaciski montażowe (1, 2, 3, 4) i pokrętło ustawiania progu zadziałania</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania 30 s dla ograniczenia wpływu chwilowych zmian światła</p>
+</li>
+</ul>
+<p><strong>Wskazówka energetyczna:</strong> najlepiej montować od strony wschodniej lub południowo-wschodniej – wcześniejsze wyłączanie odbiornika o świcie zmniejsza koszty energii i chroni środowisko.</p>
+<p><strong>Uwaga:</strong> nie montować bezpośrednio w strumieniu światła lampy, aby uniknąć cyklicznego włączania i wyłączania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-21 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567091]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-21]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="9308788164" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-2" price="75.60" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-41-2]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1396-large_default/automat-zmierzchowy-ts-41-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1397-large_default/automat-zmierzchowy-ts-41-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1398-large_default/automat-zmierzchowy-ts-41-2.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1399-large_default/automat-zmierzchowy-ts-41-2.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-41-2 – inteligentne sterowanie oświetleniem 230V</strong></h1>
+<p>Automat zmierzchowy <strong>TS-41-2</strong> służy do samoczynnego załączania odbiorników – np. oświetlenia ulic, budynków, reklam i instalacji zewnętrznych – o zmierzchu oraz ich wyłączania o świcie (lub odwrotnie). Urządzenie automatycznie reaguje na zmiany natężenia światła, zapewniając komfort i oszczędność energii elektrycznej.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie automatu zmierzchowego TS-41-2</strong></h2>
+<p>Automat znajduje zastosowanie w:</p>
+<ul>
+<li>
+<p>oświetleniu ulicznym 230V,</p>
+</li>
+<li>
+<p>oświetleniu budynków i parkingów,</p>
+</li>
+<li>
+<p>reklamach świetlnych i banerach LED,</p>
+</li>
+<li>
+<p>systemach rolet i żaluzji,</p>
+</li>
+<li>
+<p>instalacjach fotowoltaicznych.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Budowa i elementy zestawu</strong></h2>
+<p>Automat zmierzchowy TS-41-2 składa się z:</p>
+<ul>
+<li>
+<p><strong>Sterownika TS-41</strong> – obudowa niepalna (ABS V0), montaż na szynie DIN 35 mm (1 moduł, 18 mm),</p>
+</li>
+<li>
+<p><strong>Czujnika zewnętrznego IP65</strong> – Ø9,9 mm, długość 35 mm, szybki montaż na nakrętkę (klik), przewód 1 m (możliwość przedłużenia do 1000 m dla przewodów 2×0,5 mm²).</p>
+</li>
+</ul>
+<p>Prosty montaż czujnika w dowolnym miejscu dzięki systemowi szybkiego mocowania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje automatu TS-41-2</strong></h2>
+<ul>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p><strong>Duży prąd rozruchowy:</strong> odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p><strong>Galwanicznie odseparowane styki przekaźnika</strong> – konfiguracja NO (zwierny) / NC (rozwierny)</p>
+</li>
+<li>
+<p><strong>Precyzyjna regulacja logarytmiczna progu zadziałania:</strong> 1–1000 lx</p>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – załączanie odbiorników przy dużym oświetleniu</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Proporcjonalna histereza</strong> – zapobiega częstemu przełączaniu przy zmiennym oświetleniu</p>
+</li>
+<li>
+<p><strong>Opóźnienie zadziałania:</strong> ok. 60 s (ochrona przed błyskami świateł, piorunami itp.)</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED:</strong></p>
+<ul>
+<li>
+<p>Zielony – obecność napięcia 230 V</p>
+</li>
+<li>
+<p>Czerwony – przekroczenie progu oświetlenia</p>
+</li>
+<li>
+<p>Niebieski – załączenie/rozłączenie odbiornika</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i oszczędność energii</strong></h2>
+<ul>
+<li>
+<p>Montaż na <strong>szynie DIN 35 mm</strong>.</p>
+</li>
+<li>
+<p><strong>Zalecane umiejscowienie czujnika:</strong> od strony wschodniej lub południowo-wschodniej – wcześniejsze wyłączanie o świcie ogranicza zużycie energii i wspiera ochronę środowiska.</p>
+</li>
+<li>
+<p>Unikać montażu czujnika w bezpośrednim strumieniu światła lampy – może powodować cykliczne włączanie i wyłączanie.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu zmierzchowego TS-41-2 może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych. Należy zadbać o prawidłowy dobór zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567176]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-41-2]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="9308769104" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-3" price="75.60" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-41-3]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1401-large_default/automat-zmierzchowy-ts-41-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1402-large_default/automat-zmierzchowy-ts-41-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1403-large_default/automat-zmierzchowy-ts-41-3.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1400-large_default/automat-zmierzchowy-ts-41-3.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-41-3 – inteligentne sterowanie oświetleniem 230V</strong></h1>
+<p>Automat zmierzchowy <strong>TS-41-3</strong> to nowoczesne urządzenie do automatycznego włączania i wyłączania odbiorników – takich jak oświetlenie ulic, budynków, reklam, żaluzji czy instalacji zewnętrznych – w zależności od natężenia światła. Włącza się o zmierzchu i wyłącza o świcie (lub odwrotnie), zapewniając wygodę użytkowania oraz oszczędność energii.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie automatu zmierzchowego TS-41-3</strong></h2>
+<p>Automat idealnie sprawdzi się w:</p>
+<ul>
+<li>
+<p>oświetleniu ulicznym i parkingowym 230V,</p>
+</li>
+<li>
+<p>oświetleniu budynków i terenów zewnętrznych,</p>
+</li>
+<li>
+<p>reklamach świetlnych i banerach LED,</p>
+</li>
+<li>
+<p>systemach żaluzji i rolet,</p>
+</li>
+<li>
+<p>instalacjach fotowoltaicznych.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Budowa i elementy zestawu</strong></h2>
+<p>Automat zmierzchowy <strong>TS-41-3</strong> składa się z:</p>
+<ul>
+<li>
+<p><strong>Sterownika TS-41</strong> – wykonany z niepalnego tworzywa ABS (V0), montaż na szynie DIN 35 mm (1 moduł, 18 mm),</p>
+</li>
+<li>
+<p><strong>Czujnika zewnętrznego w puszce (IP65)</strong> – wykonany z niepalnego ABS, z dławikiem, przeznaczony do montażu na ścianie lub innej pionowej powierzchni za pomocą dwóch wkrętów (w zestawie).</p>
+</li>
+</ul>
+<p>Długość przewodów między sterownikiem a czujnikiem może wynosić do <strong>1000 m</strong> (dla przewodów 2×0,5 mm²).</p>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje TS-41-3</strong></h2>
+<ul>
+<li>
+<p><strong>Duża moc łączeniowa:</strong> 16 A (4000 W) 250 V AC / 16 A (384 W) 24 V DC</p>
+</li>
+<li>
+<p><strong>Duży prąd rozruchowy:</strong> odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p><strong>Styki przekaźnika galwanicznie odseparowane:</strong> 1 styk zwierny (NO), 1 styk rozwierny (NC) – możliwość dowolnych konfiguracji połączeń</p>
+</li>
+<li>
+<p><strong>Precyzyjna regulacja progu zadziałania (logarytmiczna):</strong> 1–1000 lx</p>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – tryb dla silnego oświetlenia (np. reklamy)</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Proporcjonalna histereza:</strong> stabilna praca przy zmiennych warunkach pogodowych</p>
+</li>
+<li>
+<p><strong>Opóźnienie zadziałania:</strong> ok. 60 s – zabezpieczenie przed chwilowymi zmianami oświetlenia (np. błysk pioruna, światła samochodu)</p>
+</li>
+<li>
+<p><strong>Sygnalizacja LED na sterowniku:</strong></p>
+<ul>
+<li>
+<p>Zielony LED – obecność napięcia 230 V</p>
+</li>
+<li>
+<p>Czerwony LED (migający) – przekroczenie ustawionego progu światła</p>
+</li>
+<li>
+<p>Niebieski LED – stan przekaźnika (załączenie/rozłączenie)</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i eksploatacja</strong></h2>
+<ul>
+<li>
+<p>Montaż <strong>sterownika na szynie DIN 35 mm</strong>,</p>
+</li>
+<li>
+<p><strong>Czujnik zewnętrzny</strong> montowany na ścianie lub pionowej powierzchni (2 wkręty w zestawie),</p>
+</li>
+<li>
+<p><strong>Zalecane ustawienie czujnika:</strong> strona wschodnia lub południowo-wschodnia – wcześniejsze wyłączanie o świcie zmniejsza zużycie energii i wspiera ochronę środowiska,</p>
+</li>
+<li>
+<p>Unikać montażu czujnika bezpośrednio w strumieniu światła lampy – może powodować cykliczne przełączanie.</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu zmierzchowego <strong>TS-41-3</strong> może wykonać wyłącznie osoba uprawniona do obsługi instalacji elektrycznych. Należy pamiętać o właściwym doborze zabezpieczeń.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567183]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-41-3]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+  <o id="9259727687" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-21-g-galwaniczny" price="45.52" avail="1" stock="5">
+    <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
+    <name><![CDATA[Automat Zmierzchowy TS-21-G GALWANICZNY]]></name>
+    <imgs>
+      <main url="https://sklep.mart-electronics.pl/1373-large_default/automat-zmierzchowy-ts-21-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1374-large_default/automat-zmierzchowy-ts-21-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1375-large_default/automat-zmierzchowy-ts-21-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1376-large_default/automat-zmierzchowy-ts-21-g-galwaniczny.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1377-large_default/automat-zmierzchowy-ts-21-g-galwaniczny.jpg"/>
+    </imgs>
+    <desc><![CDATA[<h1><strong>Automat zmierzchowy TS-21-G – inteligentne włączanie oświetlenia</strong></h1>
+<p><strong>Automat zmierzchowy TS-21-G</strong> służy do <strong>samoczynnego włączania i wyłączania odbiorników</strong>, takich jak oświetlenie ulic, budynków czy reklam. Włącza się o zmierzchu i wyłącza o świcie.</p>
+<h2><strong></strong></h2>
+<h2><strong>Zastosowanie</strong></h2>
+<p>TS-21-G sprawdzi się idealnie w:</p>
+<ul>
+<li>
+<p>Oświetleniu ulicznym</p>
+</li>
+<li>
+<p>Oświetleniu budynków</p>
+</li>
+<li>
+<p>Reklamach świetlnych</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Obsługiwane odbiorniki</strong></h2>
+<ul>
+<li>
+<p>Lampy: żarowe, halogenowe, jarzeniowe, energooszczędne, LED</p>
+</li>
+<li>
+<p>Obciążenia rezystancyjne</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Najważniejsze funkcje</strong></h2>
+<ul>
+<li>
+<p>Precyzyjna nastawa progu zadziałania: 1–1000 lx (logarytmiczna)</p>
+</li>
+<li>
+<p>Duża moc włączania: 16 A (4000 W), 250 V AC; 16 A (384 W), 24 V DC</p>
+</li>
+<li>
+<p>Duży prąd rozruchowy: odporność na prąd udarowy 100 A</p>
+</li>
+<li>
+<p>Stopień ochrony: IP54</p>
+</li>
+<li>
+<p>Obudowa niepalna (PE)</p>
+</li>
+<li>
+<p>Ekologiczne opakowanie</p>
+</li>
+<li>
+<p>Szybki montaż typu „klik”</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Regulacja logarytmiczna</strong></h2>
+<ul>
+<li>
+<p>1–10 lx – tryb energooszczędny</p>
+</li>
+<li>
+<p>10–100 lx – tryb standardowy</p>
+</li>
+<li>
+<p>100–1000 lx – włączanie reklam</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Sygnalizacja LED</strong></h2>
+<ul>
+<li>
+<p>Zielony LED – obecność napięcia na zaciskach 1-2</p>
+</li>
+<li>
+<p>LED – przekroczenie ustawionego progu natężenia światła (bez opóźnienia)</p>
+</li>
+</ul>
+<h2><strong></strong></h2>
+<h2><strong>Montaż i instalacja</strong></h2>
+<ul>
+<li>
+<p>Dwa wkręty mocujące do ściany wraz z kołkami (w zestawie)</p>
+</li>
+<li>
+<p>Pokrywa montowana na zatrzaski typu „klik”, łatwe zdejmowanie płaskim śrubokrętem</p>
+</li>
+<li>
+<p>Cztery zaciski montażowe (1, 2, 3, 4) i pokrętło ustawiania progu zadziałania</p>
+</li>
+<li>
+<p>Opóźnienie zadziałania 30 s dla ograniczenia wpływu chwilowych zmian światła</p>
+</li>
+</ul>
+<p><strong>Wskazówka energetyczna:</strong> najlepiej montować od strony wschodniej lub południowo-wschodniej – wcześniejsze wyłączanie odbiornika o świcie zmniejsza koszty energii i chroni środowisko.</p>
+<p><strong>Uwaga:</strong> nie montować bezpośrednio w strumieniu światła lampy, aby uniknąć cyklicznego włączania i wyłączania.</p>
+<h2><strong></strong></h2>
+<h2><strong>Bezpieczeństwo</strong></h2>
+<p></p>
+<p>Podłączenie automatu TS-21-G może wykonać <strong>wyłącznie osoba uprawniona</strong> do obsługi instalacji elektrycznych.<br />Należy pamiętać o <strong>prawidłowym doborze zabezpieczeń</strong>.</p>]]></desc>
+    <attrs>
+      <a name="EAN"><![CDATA[5904730567107]]></a>
+      <a name="Producent"><![CDATA[MART]]></a>
+      <a name="Kod producenta"><![CDATA[TS-21-G]]></a>
+      <a name="Jednostka"><![CDATA[szt.]]></a>
+    </attrs>
+  </o>
+</offers>
