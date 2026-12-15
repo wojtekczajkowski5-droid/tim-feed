@@ -71,6 +71,22 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TR-20]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,25 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[0…6 s, 0…6 min, 0…60 min]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[dowolna]]></a>
+      <a name="Montaż"><![CDATA[W puszcze instalacyjnej fi 60 mm]]></a>
+      <a name="Przekrój przewodów przyłączeniowych"><![CDATA[0,2 - 2,5 mm2]]></a>
     </attrs>
   </o>
   <o id="14083086015" url="https://sklep.mart-electronics.pl/pl/sterowniki-do-instalacji-fotowoltaicznych/sterownik-do-instalacji-fotowoltaicznych-cs-03-3" price="430.89" avail="1" stock="5">
@@ -222,6 +238,30 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[CS-03-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[3 x 16A, AC1 (4 000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[3 x 10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[3 x 8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[3 x 8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[3 x 8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[3 x 100A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[3 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[3 x 3…100 klx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[3 x 20…100% wartości ON]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[3s (±10%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[3 x 100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Trzy moduły (52 mm), na szynie TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Temperatura pracy STEROWNIKA"><![CDATA[-25...+50 °C]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Dowolna dławikiem w dół]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
+      <a name="Temperatura pracy CZUJNIKA"><![CDATA[-25...+50 °C]]></a>
     </attrs>
   </o>
   <o id="12640749204" url="https://sklep.mart-electronics.pl/pl/sterowniki-do-instalacji-fotowoltaicznych/sterownik-do-instalacji-fotowoltaicznych-cs-01-3" price="197.55" avail="1" stock="5">
@@ -362,6 +402,27 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[CS-01-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[3…100 klx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[20…100% wartości ON]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[3s (±10%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Temperatura pracy STEROWNIKA"><![CDATA[-25...+50 °C]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11976274721" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-34-100-000-lx" price="89.42" avail="1" stock="5">
@@ -481,6 +542,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-41-3.4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[100…3000…100000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Dowolna dławikiem w dół]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11755501921" url="https://sklep.mart-electronics.pl/pl/automaty-schodowe/automat-schodowy-st-20" price="51.21" avail="1" stock="5">
@@ -619,6 +702,23 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[ST-20]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Prąd zwarcia przycisków impulsowych"><![CDATA[5 mA]]></a>
+      <a name="Czas reakcji na przycisk impulsowy"><![CDATA[poniżej 40 ms]]></a>
+      <a name="Czas ponownej gotowości"><![CDATA[powyżej 200 ms]]></a>
+      <a name="Programowanie"><![CDATA[przycisk TEST-MODE]]></a>
+      <a name="Zakres regulacji"><![CDATA[1s…60s, 1s…6min, 1s…60min]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[dowolna]]></a>
+      <a name="Sposób montażu"><![CDATA[w puszce instalacyjnej fi 60 mm]]></a>
     </attrs>
   </o>
   <o id="11739304606" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-21" price="51.21" avail="1" stock="5">
@@ -749,6 +849,27 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[BR-21]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Prąd zwarcia przycisków impulsowych"><![CDATA[5 mA]]></a>
+      <a name="Czas reakcji na przycisk impulsowy"><![CDATA[poniżej 40 ms]]></a>
+      <a name="Czas ponownej gotowości"><![CDATA[powyżej 200 ms]]></a>
+      <a name="Zakres regulacji"><![CDATA[0…6 s, 0…6 min, 0…60 min]]></a>
+      <a name="Dokładność pomiaru"><![CDATA[5%]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[dowolna]]></a>
+      <a name="Montaż"><![CDATA[W puszcze instalacyjnej fi 60 mm]]></a>
+      <a name="Przekrój przewodów przyłączeniowych"><![CDATA[0,2 - 2,5 mm2]]></a>
+      <a name="Kontrola działania"><![CDATA[Przycisk TEST-MODE]]></a>
     </attrs>
   </o>
   <o id="11488615417" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-54-2-24v-ac-dc" price="55.28" avail="1" stock="5">
@@ -860,6 +981,25 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-54-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[24V AC DC]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[47mm x 54mm x 28mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11488559258" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-53-2-12v-ac-dc" price="55.28" avail="1" stock="5">
@@ -971,6 +1111,25 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-53-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[12V AC DC]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[47mm x 54mm x 28mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11435178898" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-52-4" price="48.77" avail="1" stock="5">
@@ -1085,6 +1244,25 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-52-4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[9…30V DC]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[5A]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[12V – 0,1W; 24V – 0,3W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[36mm x 42mm x 15mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11435125872" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-52-3" price="48.77" avail="1" stock="5">
@@ -1199,6 +1377,25 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-52-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[9…30V DC]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[5A]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[12V – 0,1W; 24V – 0,3W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[36mm x 42mm x 15mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11434921833" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-51-4" price="65.85" avail="1" stock="5">
@@ -1313,6 +1510,27 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-51-4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[47mm x 54mm x 28mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11419787245" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-51-3" price="65.85" avail="1" stock="5">
@@ -1427,6 +1645,27 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-51-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Stopień ochrony AUTOMATU"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Dowolna dławikiem w dół]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
+      <a name="Wymiary AUTOMATU"><![CDATA[47 mm x 54 mm x 28 mm]]></a>
     </attrs>
   </o>
   <o id="11390653626" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-52-2" price="40.64" avail="1" stock="5">
@@ -1539,6 +1778,23 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-52-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[9…30V DC]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[5A]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[5A]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[12V – 0,1W; 24V – 0,3W]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[36mm x 42mm x 15mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11387250605" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-51-2" price="62.59" avail="1" stock="5">
@@ -1650,6 +1906,26 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-51-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Wymiary STEROWNIKA"><![CDATA[47mm x 54mm x 28mm]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Dowolna]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="11237553887" url="https://sklep.mart-electronics.pl/pl/automaty-schodowe/automat-schodowy-st-10" price="55.28" avail="1" stock="5">
@@ -1776,6 +2052,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[ST-10]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Prąd zwarcia przycisków impulsowych"><![CDATA[5 mA]]></a>
+      <a name="Czas reakcji na przycisk impulsowy"><![CDATA[poniżej 40 ms]]></a>
+      <a name="Czas ponownej gotowości"><![CDATA[powyżej 200 ms]]></a>
+      <a name="Programowanie"><![CDATA[przycisk TEST-MODE]]></a>
+      <a name="Zakres regulacji"><![CDATA[0…6 s, 0…6 min, 0…60 min]]></a>
+      <a name="Dokładność pomiaru"><![CDATA[5%]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Montaż"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Przekrój przewodów przyłączeniowych"><![CDATA[0,2 - 2,5 mm2]]></a>
+      <a name="Temperatura pracy"><![CDATA[-40...+70 °C]]></a>
     </attrs>
   </o>
   <o id="11162124570" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-1" price="55.28" avail="1" stock="5">
@@ -1900,6 +2198,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-31-1]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 65]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Wymiary"><![CDATA[113mm x 64mm x 44mm]]></a>
+      <a name="Sposób montażu"><![CDATA[natynkowy za pomocą dwóch wkrętów (w zestawie)]]></a>
     </attrs>
   </o>
   <o id="11027126717" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-2" price="56.90" avail="1" stock="5">
@@ -2023,6 +2339,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-31-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 65]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Wymiary"><![CDATA[88mm x 90mm x 44mm]]></a>
+      <a name="Sposób montażu"><![CDATA[natynkowy za pomocą dwóch wkrętów (w zestawie)]]></a>
     </attrs>
   </o>
   <o id="10640464770" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-20" price="45.52" avail="1" stock="5">
@@ -2138,6 +2472,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[BR-20]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Czas reakcji na przycisk impulsowy"><![CDATA[poniżej 40 ms]]></a>
+      <a name="Czas ponownej gotowości"><![CDATA[powyżej 200 ms]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[dowolna]]></a>
+      <a name="Wymiary"><![CDATA[46mm x 42mm x 21mm, fi 54 mm]]></a>
+      <a name="Montaż"><![CDATA[W puszcze instalacyjnej fi 60 mm]]></a>
+      <a name="Przekrój przewodów przyłączeniowych"><![CDATA[0,2 - 2,5 mm2]]></a>
     </attrs>
   </o>
   <o id="10636694906" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-11" price="55.28" avail="1" stock="5">
@@ -2254,6 +2606,25 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[BR-11]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Prąd zwarcia przycisków impulsowych"><![CDATA[5 mA]]></a>
+      <a name="Czas reakcji na przycisk impulsowy"><![CDATA[poniżej 40 ms]]></a>
+      <a name="Czas ponownej gotowości"><![CDATA[powyżej 200 ms]]></a>
+      <a name="Zakresy opóźnienia czasowego"><![CDATA[60 s, 6 min, 60 min]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Montaż"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Przekrój przewodów przyłączeniowych"><![CDATA[0,2 - 2,5 mm2]]></a>
+      <a name="Kontrola działania"><![CDATA[przycisk TEST]]></a>
     </attrs>
   </o>
   <o id="10533884243" url="https://sklep.mart-electronics.pl/pl/przekazniki-bistabilne/przekaznik-bistabilny-br-10" price="43.08" avail="1" stock="5">
@@ -2375,6 +2746,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[BR-10]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,5 W]]></a>
+      <a name="Prąd zwarcia przycisków impulsowych"><![CDATA[5 mA]]></a>
+      <a name="Czas reakcji na przycisk impulsowy"><![CDATA[poniżej 40 ms]]></a>
+      <a name="Czas ponownej gotowości"><![CDATA[powyżej 200 ms]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 20]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Montaż"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Przekrój przewodów przyłączeniowych"><![CDATA[0,2 - 2,5 mm2]]></a>
+      <a name="Kontrola działania"><![CDATA[przycisk TEST]]></a>
     </attrs>
   </o>
   <o id="10478580013" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-2-g4-galwaniczny-100-000lx" price="59.34" avail="1" stock="5">
@@ -2506,6 +2895,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-31-2-G.4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[100…3000…100000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 65]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Wymiary"><![CDATA[88mm x 90mm x 44mm]]></a>
+      <a name="Sposób montażu"><![CDATA[natynkowy za pomocą dwóch wkrętów (w zestawie)]]></a>
     </attrs>
   </o>
   <o id="10063937156" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-43-4" price="83.73" avail="1" stock="5">
@@ -2608,6 +3015,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-43-4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[1…30…1000 lx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[astronomiczny środek nocy ± 2h]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="10063724843" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-43-3" price="83.73" avail="1" stock="5">
@@ -2709,6 +3138,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-43-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[1…30…1000 lx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[astronomiczny środek nocy ± 2h]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Dowolna dławikiem w dół]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="10063590080" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-43-2" price="83.73" avail="1" stock="5">
@@ -2808,6 +3259,26 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-43-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[1…30…1000 lx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[astronomiczny środek nocy ± 2h]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="10060803298" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-4" price="75.60" avail="1" stock="5">
@@ -2927,6 +3398,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-41-4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="10009195236" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-42-3" price="83.73" avail="1" stock="5">
@@ -3051,14 +3544,36 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-42-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[1…10…100 lx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[1…10…100 lx]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Dowolna dławikiem w dół]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="10009193012" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-42-4" price="83.73" avail="1" stock="5">
     <cat><![CDATA[Automatyka budynkowa/Automaty zmierzchowe]]></cat>
     <name><![CDATA[Automat Zmierzchowy TS-42-4]]></name>
     <imgs>
-      <main url="https://sklep.mart-electronics.pl/1558-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
-      <i url="https://sklep.mart-electronics.pl/1557-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
+      <main url="https://sklep.mart-electronics.pl/1557-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
+      <i url="https://sklep.mart-electronics.pl/1558-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
       <i url="https://sklep.mart-electronics.pl/1559-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
       <i url="https://sklep.mart-electronics.pl/1560-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
       <i url="https://sklep.mart-electronics.pl/1422-large_default/automat-zmierzchowy-ts-42-4.jpg"/>
@@ -3175,6 +3690,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-42-4]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[1…10…100 lx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[1…10…100 lx]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="10009117921" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-42-2" price="83.73" avail="1" stock="5">
@@ -3297,6 +3834,27 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-42-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji ON"><![CDATA[1…10…100 lx]]></a>
+      <a name="Zakres regulacji OFF"><![CDATA[1…10…100 lx]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="9401075479" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-31-2-g-galwaniczny" price="59.34" avail="1" stock="5">
@@ -3427,6 +3985,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-31-2-G]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,2 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 65]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Wymiary"><![CDATA[88mm x 90mm x 44mm]]></a>
+      <a name="Sposób montażu"><![CDATA[natynkowy za pomocą dwóch wkrętów (w zestawie)]]></a>
     </attrs>
   </o>
   <o id="9367802322" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-21" price="43.08" avail="1" stock="5">
@@ -3542,6 +4118,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-21]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 54]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Wymiary"><![CDATA[92mm x 92mm x 44mm]]></a>
+      <a name="Sposób montażu"><![CDATA[natynkowy za pomocą dwóch wkrętów (w zestawie)]]></a>
     </attrs>
   </o>
   <o id="9308788164" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-2" price="75.60" avail="1" stock="5">
@@ -3656,6 +4250,27 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-41-2]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Nakrętka “KLIK”, uszczelka]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="9308769104" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-41-3" price="75.60" avail="1" stock="5">
@@ -3774,6 +4389,28 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-41-3]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO, 1 x NC]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[60s (± 5%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony STEROWNIKA"><![CDATA[IP 20]]></a>
+      <a name="Montaż STEROWNIKA"><![CDATA[Jedno pole 18 mm, szyna TH35]]></a>
+      <a name="Pozycja pracy STEROWNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Stopień ochrony CZUJNIKA"><![CDATA[IP 65]]></a>
+      <a name="Wymiary CZUJNIKA"><![CDATA[40mm x 30mm x 64mm plus dławica PG9]]></a>
+      <a name="Montaż CZUJNIKA"><![CDATA[Dwoma wkrętami (w zestawie)]]></a>
+      <a name="Pozycja pracy CZUJNIKA"><![CDATA[Pionowa]]></a>
+      <a name="Długość przewodu do CZUJNIKA"><![CDATA[max. 1 000 m (2x0,5mm2)]]></a>
     </attrs>
   </o>
   <o id="9259727687" url="https://sklep.mart-electronics.pl/pl/automaty-zmierzchowe/automat-zmierzchowy-ts-21-g-galwaniczny" price="45.52" avail="1" stock="5">
@@ -3886,6 +4523,24 @@
       <a name="Producent"><![CDATA[MART]]></a>
       <a name="Kod producenta"><![CDATA[TS-21-G]]></a>
       <a name="Jednostka"><![CDATA[szt.]]></a>
+      <a name="Znamionowe napięcie zasilania"><![CDATA[230V AC, + 10%, -15%]]></a>
+      <a name="Częstotliwość znamionowa"><![CDATA[50 Hz]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - obciążenie rezystancyjne"><![CDATA[16A, AC1 (4000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy żarowe"><![CDATA[10A (2500 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy halogenowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy jarzeniowe"><![CDATA[8A (2000 W)]]></a>
+      <a name="Maksymalny prąd obciążenia (moc) - lampy energooszczędne i LED"><![CDATA[8A (2000 W)]]></a>
+      <a name="Chwilowy prąd rozruchowy"><![CDATA[100 A]]></a>
+      <a name="Styki wykonawcze"><![CDATA[1 x NO]]></a>
+      <a name="Znamionowy pobór mocy"><![CDATA[0,7 W]]></a>
+      <a name="Zakres regulacji"><![CDATA[1...10...100...1000 lx]]></a>
+      <a name="Histereza"><![CDATA[100%]]></a>
+      <a name="Opóźnienie załączenia i wyłączenia"><![CDATA[30 sek (±20%)]]></a>
+      <a name="Trwałość mechaniczna"><![CDATA[100 000 cykli]]></a>
+      <a name="Stopień ochrony"><![CDATA[IP 54]]></a>
+      <a name="Pozycja pracy"><![CDATA[pionowa]]></a>
+      <a name="Wymiary"><![CDATA[92mm x 92mm x 44mm]]></a>
+      <a name="Sposób montażu"><![CDATA[natynkowy za pomocą dwóch wkrętów (w zestawie)]]></a>
     </attrs>
   </o>
 </offers>
